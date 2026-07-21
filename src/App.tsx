@@ -1,4 +1,4 @@
-import { useEffect } from 'react';
+import { useEffect, useState } from 'react';
 import { BrowserRouter, Routes, Route, useLocation } from 'react-router-dom';
 import './index.css';
 
@@ -19,13 +19,26 @@ function ScrollToTop() {
 }
 
 function App() {
+  const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
+
+  const toggleMenu = () => {
+    setIsMobileMenuOpen(!isMobileMenuOpen);
+  };
+
   return (
     <BrowserRouter>
       <ScrollToTop />
       <nav className="navbar">
           <div className="nav-container">
               <a href="/" className="logo">Carte de Bangkok</a>
-              <ul className="nav-links">
+              
+              <div className="hamburger" onClick={toggleMenu}>
+                  <span></span>
+                  <span></span>
+                  <span></span>
+              </div>
+              
+              <ul className={`nav-links ${isMobileMenuOpen ? 'active' : ''}`}>
                   <li><a href="/nang-loeng">Nang Loeng</a></li>
                   <li><a href="/ban-chang-mai">Ban Chang Mai</a></li>
                   <li><a href="/khlong-lat-mayom">Khlong Lat Mayom</a></li>

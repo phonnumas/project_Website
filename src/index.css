@@ -119,6 +119,21 @@ a:hover {
     background-color: rgba(112, 130, 101, 0.1);
 }
 
+.hamburger {
+    display: none;
+    flex-direction: column;
+    cursor: pointer;
+    gap: 5px;
+}
+
+.hamburger span {
+    width: 25px;
+    height: 3px;
+    background-color: var(--accent-green);
+    border-radius: 2px;
+    transition: all 0.3s ease;
+}
+
 /* ==========================================================================
    Hero Section
    ========================================================================== */
@@ -569,13 +584,27 @@ html {
 }
 @media (max-width: 900px) {
     .nav-container {
-        flex-direction: column;
-        gap: 15px;
-        padding: 10px 15px;
+        padding: 10px 20px;
+        flex-direction: row;
+        position: relative;
+    }
+    .hamburger {
+        display: flex;
     }
     .nav-links {
-        flex-wrap: wrap;
-        justify-content: center;
-        gap: 10px;
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background-color: rgba(232, 220, 196, 0.98);
+        padding: 20px 0;
+        text-align: center;
+        box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        border-bottom: 1px solid var(--accent-beige);
+    }
+    .nav-links.active {
+        display: flex;
     }
 }
