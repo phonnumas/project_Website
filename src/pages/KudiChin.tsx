@@ -10,18 +10,7 @@ export default function KudiChin() {
 
                   
                     <div className="community-page-layout">
-                        <aside className="community-sidebar">
-                            <nav>
-                                <ul>
-                                    <li style={{ marginBottom: '25px', borderBottom: '1px solid var(--accent-beige)', paddingBottom: '15px' }}><a href="#kudi-chin" style={{ fontSize: '1.3rem', color: 'var(--accent-terracotta)' }}>Kudi Chin</a></li>
-                                    <li><a href="#origine">L’origine</a></li>
-                                    <li><a href="#particularites">Les particularités</a></li>
-                                    <li><a href="#produits">Les produits</a></li>
-                                    <li><a href="#mode-de-vie">Le mode de vie</a></li>
-                                    <li><a href="#transport">Comment s’y rendre</a></li>
-                                </ul>
-                            </nav>
-                        </aside>
+
                         <div className="community-main-content">
                             <div className="community-split">
                       <div className="left-column">
