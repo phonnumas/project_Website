@@ -1,0 +1,444 @@
+/* ==========================================================================
+   CSS - Bangkok Communities (Retour aux sources)
+   ========================================================================== */
+
+   :root {
+    /* Color Palette matching the 'Carte' watercolor design */
+    --bg-color: #f7f5ed; /* Soft parchment background */
+    --text-main: #4a4238; /* Dark brown/grey text */
+    --text-muted: #7a7063;
+    
+    --accent-green: #7d967e; /* Sage green for accents */
+    --accent-green-hover: #6a806b;
+    --accent-terracotta: #c68c76; /* Soft terracotta for highlights */
+    --accent-beige: #e5dac6; /* Card backgrounds */
+    --accent-blue: #8096a6; /* Soft blue from the river illustration */
+    
+    /* Typography */
+    --font-heading: 'Playfair Display', serif;
+    --font-body: 'Lora', serif;
+    --font-accent: 'Cinzel', serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-body);
+    background-color: var(--bg-color);
+    color: var(--text-main);
+    line-height: 1.7;
+    background-image: url('data:image/svg+xml;utf8,<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg"><filter id="noiseFilter"><feTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves="3" stitchTiles="stitch"/></filter><rect width="100%" height="100%" filter="url(%23noiseFilter)" opacity="0.04"/></svg>');
+}
+
+/* ==========================================================================
+   Typography
+   ========================================================================== */
+h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+    font-weight: 700;
+    color: var(--text-main);
+    margin-bottom: 1rem;
+}
+
+p {
+    margin-bottom: 1.2rem;
+}
+
+a {
+    color: var(--accent-green);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: var(--accent-terracotta);
+}
+
+/* ==========================================================================
+   Layout & Container
+   ========================================================================== */
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* ==========================================================================
+   Navigation
+   ========================================================================== */
+.navbar {
+    background-color: rgba(247, 245, 237, 0.95);
+    backdrop-filter: blur(5px);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 1px solid var(--accent-beige);
+    box-shadow: 0 2px 10px rgba(0,0,0,0.03);
+}
+
+.nav-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-family: var(--font-accent);
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: var(--accent-green);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links li a {
+    font-family: var(--font-heading);
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: var(--text-main);
+    padding: 5px 10px;
+    border-radius: 4px;
+}
+
+.nav-links li a:hover {
+    color: var(--accent-green);
+    background-color: rgba(125, 150, 126, 0.1);
+}
+
+/* ==========================================================================
+   Hero Section
+   ========================================================================== */
+.hero-section {
+    padding: 80px 20px;
+    text-align: center;
+    background: linear-gradient(to bottom, rgba(229, 218, 198, 0.4), transparent);
+}
+
+.hero-content {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.main-title {
+    font-size: 3rem;
+    font-style: italic;
+    color: var(--text-main);
+    margin-bottom: 10px;
+    position: relative;
+    display: inline-block;
+}
+
+.subtitle {
+    font-family: var(--font-body);
+    font-size: 1.2rem;
+    color: var(--accent-terracotta);
+    margin-bottom: 40px;
+    font-style: italic;
+}
+
+.intro-text {
+    text-align: justify;
+    font-size: 1.05rem;
+    background-color: rgba(255,255,255,0.4);
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.02);
+    border: 1px solid rgba(229, 218, 198, 0.5);
+    margin-bottom: 40px;
+}
+
+.map-placeholder {
+    width: 100%;
+    height: 400px;
+    background-color: var(--accent-beige);
+    border: 2px dashed var(--accent-green);
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: var(--accent-green);
+    font-family: var(--font-heading);
+    font-size: 1.2rem;
+    margin-top: 40px;
+    opacity: 0.8;
+}
+
+.map-placeholder i {
+    font-size: 3rem;
+    margin-bottom: 15px;
+}
+
+/* ==========================================================================
+   Community Sections
+   ========================================================================== */
+.community-section {
+    padding: 60px 0;
+    border-bottom: 1px solid var(--accent-beige);
+}
+
+.community-section:nth-child(even) {
+    background-color: rgba(229, 218, 198, 0.15);
+}
+
+.community-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.community-header h2 {
+    font-size: 2.5rem;
+    color: var(--accent-green);
+    display: inline-block;
+    position: relative;
+}
+
+.header-decoration {
+    width: 80px;
+    height: 3px;
+    background-color: var(--accent-terracotta);
+    margin: 15px auto 0;
+    border-radius: 2px;
+}
+
+.image-placeholder {
+    width: 100%;
+    height: 300px;
+    background-color: #f0ebe1;
+    border: 2px dashed #d1c8b4;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: var(--text-muted);
+    margin-bottom: 40px;
+    font-style: italic;
+}
+
+.image-placeholder i {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+    color: #c4bcac;
+}
+
+.content-block {
+    margin-bottom: 35px;
+}
+
+.content-block h3 {
+    font-size: 1.6rem;
+    color: var(--text-main);
+    border-bottom: 1px solid var(--accent-beige);
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+    font-style: italic;
+}
+
+.content-block h4 {
+    font-size: 1.1rem;
+    color: var(--accent-blue);
+    margin-top: 20px;
+    margin-bottom: 8px;
+}
+
+.list-item {
+    margin-bottom: 20px;
+    padding-left: 15px;
+    border-left: 3px solid rgba(125, 150, 126, 0.3);
+}
+
+.transport-block {
+    background-color: #fffdf9;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 2px 15px rgba(0,0,0,0.03);
+    border: 1px solid var(--accent-beige);
+}
+
+.transport-block ul {
+    list-style-type: none;
+}
+
+.transport-block li {
+    margin-bottom: 15px;
+    padding-left: 25px;
+    position: relative;
+}
+
+.transport-block li::before {
+    content: "\f0a4"; /* FontAwesome hand-point-right */
+    font-family: "Font Awesome 6 Free";
+    font-weight: 900;
+    position: absolute;
+    left: 0;
+    color: var(--accent-terracotta);
+}
+
+/* ==========================================================================
+   Contact Section
+   ========================================================================== */
+.contact-section {
+    padding: 80px 0;
+    background: linear-gradient(to top, rgba(229, 218, 198, 0.4), transparent);
+}
+
+.contact-intro {
+    text-align: center;
+    font-size: 1.2rem;
+    font-family: var(--font-heading);
+    font-style: italic;
+    margin-bottom: 40px;
+}
+
+.authors-section {
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    margin-bottom: 30px;
+}
+
+.author {
+    text-align: center;
+}
+
+.author-avatar {
+    width: 120px;
+    height: 120px;
+    background-color: var(--accent-beige);
+    border-radius: 50%;
+    margin: 0 auto 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 4px solid #fff;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    color: var(--text-muted);
+    font-size: 3rem;
+}
+
+.site-credit {
+    text-align: center;
+    font-size: 0.9rem;
+    color: var(--text-muted);
+    margin-bottom: 50px;
+}
+
+.contact-form-container {
+    background-color: #fffdf9;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+    border: 1px solid var(--accent-beige);
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.contact-form {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.form-group.full-width {
+    grid-column: 1 / -1;
+}
+
+.contact-form label {
+    display: block;
+    margin-bottom: 8px;
+    font-family: var(--font-heading);
+    font-weight: 600;
+    color: var(--text-main);
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #dcd5c8;
+    border-radius: 6px;
+    background-color: #fbfaf6;
+    font-family: var(--font-body);
+    font-size: 1rem;
+    color: var(--text-main);
+    transition: all 0.3s ease;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    outline: none;
+    border-color: var(--accent-green);
+    box-shadow: 0 0 0 3px rgba(125, 150, 126, 0.2);
+}
+
+.form-submit {
+    grid-column: 1 / -1;
+    text-align: center;
+    margin-top: 10px;
+}
+
+.form-submit button {
+    background-color: var(--accent-green);
+    color: white;
+    border: none;
+    padding: 15px 40px;
+    font-family: var(--font-heading);
+    font-size: 1.1rem;
+    font-weight: 600;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.form-submit button:hover {
+    background-color: var(--accent-green-hover);
+}
+
+.response-note {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    margin-top: 10px;
+    font-style: italic;
+}
+
+/* ==========================================================================
+   Footer
+   ========================================================================== */
+footer {
+    text-align: center;
+    padding: 30px 0;
+    background-color: var(--text-main);
+    color: #f0ebe1;
+    font-size: 0.9rem;
+}
+
+/* ==========================================================================
+   Responsive
+   ========================================================================== */
+@media (max-width: 768px) {
+    .main-title {
+        font-size: 2.2rem;
+    }
+    
+    .contact-form {
+        grid-template-columns: 1fr;
+    }
+    
+    .nav-links {
+        display: none; /* simple mobile handling */
+    }
+}
