@@ -13,6 +13,7 @@ export default function BanChangMai() {
                         <aside className="community-sidebar">
                             <nav>
                                 <ul>
+                                    <li style={{ marginBottom: '25px', borderBottom: '1px solid var(--accent-beige)', paddingBottom: '15px' }}><a href="#ban-chang-mai" style={{ fontSize: '1.3rem', color: 'var(--accent-terracotta)' }}>Ban Chang Mai</a></li>
                                     <li><a href="#origine">L’origine</a></li>
                                     <li><a href="#particularites">Les particularités</a></li>
                                     <li><a href="#produits">Les produits</a></li>
