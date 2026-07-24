@@ -116,7 +116,9 @@ export default function KudiChin() {
                   </div>
                   
                   <div className="horizontal-scroll-gallery" ref={galleryRef}>
-                      {Array.from({ length: 35 }, (_, i) => i + 1).map(num => (
+                      {Array.from({ length: 35 }, (_, i) => i + 1)
+                          .filter(num => num !== 2)
+                          .map(num => (
                           <img key={num} src={`/Kudi_Chin/LINE_ALBUM_Kudi%20Chin_260724_${num}.jpg`} alt={`Kudi Chin Gallery ${num}`} />
                       ))}
                   </div>

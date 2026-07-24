@@ -1,4 +1,28 @@
+import { useRef, useEffect } from 'react';
+
 export default function Home() {
+    const galleryRef = useRef<HTMLDivElement>(null);
+
+    useEffect(() => {
+        const handleWheel = (e: WheelEvent) => {
+            if (galleryRef.current && galleryRef.current.contains(e.target as Node)) {
+                e.preventDefault();
+                galleryRef.current.scrollLeft += e.deltaY;
+            }
+        };
+
+        const currentRef = galleryRef.current;
+        if (currentRef) {
+            currentRef.addEventListener('wheel', handleWheel, { passive: false });
+        }
+
+        return () => {
+            if (currentRef) {
+                currentRef.removeEventListener('wheel', handleWheel);
+            }
+        };
+    }, []);
+
     return (
         <>
             <div className="home-bg-decoration"></div>
@@ -13,23 +37,10 @@ export default function Home() {
                   <p>Que vous soyez touriste, passionné de culture ou simplement à la recherche de nouveaux endroits à visiter à Bangkok, nous vous invitons à partir avec nous à la découverte de ces communautés locales. Vous y trouverez un patrimoine vivant, des traditions précieuses et des expériences que l’on ne trouve pas toujours dans les guides touristiques.</p>
               </div>
               
-              <div className="image-grid-4">
-                  <div className="grid-placeholder">
-                      <i className="fa-regular fa-image"></i>
-                      <p>[ Image 1 - Carte Interactive ]</p>
-                  </div>
-                  <div className="grid-placeholder">
-                      <i className="fa-regular fa-image"></i>
-                      <p>[ Image 2 - Carte Interactive ]</p>
-                  </div>
-                  <div className="grid-placeholder">
-                      <i className="fa-regular fa-image"></i>
-                      <p>[ Image 3 - Carte Interactive ]</p>
-                  </div>
-                  <div className="grid-placeholder">
-                      <i className="fa-regular fa-image"></i>
-                      <p>[ Image 4 - Carte Interactive ]</p>
-                  </div>
+              <div className="horizontal-scroll-gallery" ref={galleryRef}>
+                  {Array.from({ length: 4 }, (_, i) => i + 1).map(num => (
+                      <img key={num} src={`/Homepage/LINE_ALBUM_Homepage_260724_${num}.jpg`} alt={`Homepage Gallery ${num}`} />
+                  ))}
               </div>
           </div>
       </header>
