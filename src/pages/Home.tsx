@@ -1,6 +1,7 @@
 export default function Home() {
     return (
         <>
+            <div className="home-bg-decoration"></div>
             <header id="accueil" className="hero-section">
           <div className="hero-content">
               <h1 className="main-title">Carte des communautés de Bangkok</h1>

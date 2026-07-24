@@ -1,6 +1,7 @@
 export default function KudiChin() {
     return (
-        <main>
+        <main className="community-page-layout">
+            <div className="kudi-chin-bg-decoration"></div>
             <section id="kudi-chin" className="community-section">
               <div className="container">
                   <div className="community-header">
@@ -11,28 +12,9 @@ export default function KudiChin() {
                   
                     <div className="community-page-layout">
 
-                        <div className="community-main-content">
+                        <div className="community-main-content" style={{ paddingTop: '45vh' }}>
                             <div className="community-split">
                       <div className="left-column">
-                          <div className="image-grid-4">
-                              <div className="grid-placeholder">
-                                  <i className="fa-regular fa-image"></i>
-                                  <p>[ Image 1 - Kudi Chin ]</p>
-                              </div>
-                              <div className="grid-placeholder">
-                                  <i className="fa-regular fa-image"></i>
-                                  <p>[ Image 2 - Kudi Chin ]</p>
-                              </div>
-                              <div className="grid-placeholder">
-                                  <i className="fa-regular fa-image"></i>
-                                  <p>[ Image 3 - Kudi Chin ]</p>
-                              </div>
-                              <div className="grid-placeholder">
-                                  <i className="fa-regular fa-image"></i>
-                                  <p>[ Image 4 - Kudi Chin ]</p>
-                              </div>
-                          </div>
-
                           <div className="content-block">
                               <h3 id="origine">L’origine</h3>
                               <p>Kudi Chin est une communauté historique située sur les rives du fleuve Chao Phraya. Son origine remonte à l’époque du royaume de Thonburi, il y a plus de 250 ans. Après avoir établi Thonburi comme capitale du Siam, le roi Taksin accorda des terres dans cette zone aux Portugais qui avaient apporté leur soutien au royaume sur les plans militaire et commercial. Cette concession favorisa l’installation d’une communauté portugaise et catholique qui s’y développa progressivement.</p>
@@ -60,6 +42,13 @@ export default function KudiChin() {
                       <div className="right-column">
                           <div className="content-block">
                               <h3 id="produits">Les produits emblématiques de la communauté</h3>
+                              
+                              <div className="image-grid-4">
+                                  <img src="/KudiChin_2.jpg" alt="Kudi Chin - Image 2" className="grid-image" />
+                                  <img src="/KudiChin_3.jpg" alt="Kudi Chin - Image 3" className="grid-image" />
+                                  <img src="/KudiChin_4.jpg" alt="Kudi Chin - Image 4" className="grid-image" />
+                                  <img src="/KudiChin_5.jpg" alt="Kudi Chin - Image 5" className="grid-image" />
+                              </div>
                               <div className="list-item">
                                   <h4>1. Khanom Farang Kudi Chin</h4>
                                   <p>Cette pâtisserie traditionnelle est l’un des symboles de la communauté. Inspirée de l’influence portugaise, elle possède une texture moelleuse et un parfum délicat. Elle est généralement décorée de raisins secs, de fruits confits ou de fruits séchés. Elle constitue également un souvenir incontournable pour les visiteurs.</p>
@@ -80,6 +69,12 @@ export default function KudiChin() {
 
                           <div className="content-block">
                               <h3 id="mode-de-vie">Le mode de vie et l’identité culturelle</h3>
+                              
+                              <div className="image-grid-4">
+                                  <img src="/KudiChin_1.jpg" alt="Kudi Chin Lifestyle 1" className="grid-image" />
+                                  <img src="/KudiChin_51.jpg" alt="Kudi Chin Lifestyle 2" className="grid-image" />
+                              </div>
+
                               <p>Les habitants de Kudi Chin continuent de mener un mode de vie traditionnel. Beaucoup exercent des activités commerciales ou se consacrent à la préparation de plats et de pâtisseries traditionnels dont les recettes ont été transmises au sein des familles depuis plusieurs générations. De nombreuses familles utilisent encore les recettes et les méthodes de fabrication transmises de génération en génération, ce qui permet de préserver le patrimoine culinaire local.</p>
                               <p>L’identité de la communauté repose sur la coexistence et le mélange harmonieux des cultures thaïlandaise, chinoise et portugaise. Cette diversité se reflète dans la gastronomie, l’architecture, les lieux de culte et le quotidien des habitants. Grâce à cette richesse culturelle, Kudi Chin demeure aujourd’hui une communauté multiculturelle pleine de charme et d’une grande valeur historique à Bangkok.</p>
                           </div>

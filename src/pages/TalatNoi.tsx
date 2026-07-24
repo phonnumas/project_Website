@@ -1,6 +1,7 @@
 export default function TalatNoi() {
     return (
-        <main>
+        <main className="community-page-layout">
+            <div className="talat-noi-bg-decoration"></div>
             <section id="talat-noi" className="community-section">
               <div className="container">
                   <div className="community-header">
@@ -11,28 +12,9 @@ export default function TalatNoi() {
                   
                     <div className="community-page-layout">
 
-                        <div className="community-main-content">
+                        <div className="community-main-content" style={{ paddingTop: '45vh' }}>
                             <div className="community-split">
                       <div className="left-column">
-                          <div className="image-grid-4">
-                              <div className="grid-placeholder">
-                                  <i className="fa-regular fa-image"></i>
-                                  <p>[ Image 1 - Talat Noi ]</p>
-                              </div>
-                              <div className="grid-placeholder">
-                                  <i className="fa-regular fa-image"></i>
-                                  <p>[ Image 2 - Talat Noi ]</p>
-                              </div>
-                              <div className="grid-placeholder">
-                                  <i className="fa-regular fa-image"></i>
-                                  <p>[ Image 3 - Talat Noi ]</p>
-                              </div>
-                              <div className="grid-placeholder">
-                                  <i className="fa-regular fa-image"></i>
-                                  <p>[ Image 4 - Talat Noi ]</p>
-                              </div>
-                          </div>
-
                           <div className="content-block">
                               <h3 id="origine">L’origine</h3>
                               <p>Talat Noi est l’une des plus anciennes communautés de Bangkok. Située dans le quartier historique de Charoen Krung. Cette communauté existe depuis plus de 200 ans, depuis le début de l’époque de Rattanakosin. Autrefois connue sous le nom de Ban Rong Kratha, cette zone accueillait principalement des artisans chinois hokkiens spécialisés dans le travail du métal. Grâce à sa proximité avec Sampheng, principal centre commercial de Bangkok à l’époque, le quartier est rapidement devenu un lieu d’installation privilégié pour les marchands chinois arrivés par voie fluviale.</p>
@@ -67,6 +49,13 @@ export default function TalatNoi() {
                       <div className="right-column">
                           <div className="content-block">
                               <h3 id="produits">Les produits emblématiques de la communauté</h3>
+                              
+                              <div className="image-grid-4">
+                                  <img src="/TalatNoi_1.jpg" alt="Talat Noi - Image 1" className="grid-image" />
+                                  <img src="/TalatNoi_2.jpg" alt="Talat Noi - Image 2" className="grid-image" />
+                                  <img src="/TalatNoi_3.jpg" alt="Talat Noi - Image 3" className="grid-image" />
+                                  <img src="/TalatNoi_4.jpg" alt="Talat Noi - Image 4" className="grid-image" />
+                              </div>
                               <div className="list-item">
                                   <h4>1. Les coussins d’offrande de la boutique Heng Seng</h4>
                                   <p>La boutique Heng Seng est aujourd’hui le dernier atelier de Thaïlande spécialisé dans la fabrication traditionnelle de coussins destinés aux rites et cérémonies traditionnels chinois. Ces objets représentent un important héritage culturel de la communauté chinoise.</p>
@@ -91,6 +80,12 @@ export default function TalatNoi() {
 
                           <div className="content-block">
                               <h3 id="mode-de-vie">Le mode de vie et l’identité culturelle</h3>
+                              
+                              <div className="image-grid-4">
+                                  <img src="/TalatNoi_5.jpg" alt="Talat Noi Lifestyle 1" className="grid-image" />
+                                  <img src="/TalatNoi_6.jpg" alt="Talat Noi Lifestyle 2" className="grid-image" />
+                              </div>
+
                               <p>Surnommé Talak Kia par les habitants d’origine chinoise, Talat Noi est un quartier historique situé sur les rives du fleuve Chao Phraya. Malgré l’évolution rapide de Bangkok, le quartier a su préserver son mode de vie traditionnel ainsi que le charme de son patrimoine culturel.</p>
                               <p>Ancien quartier commerçant lié au transport fluvial, Talat Noi est aujourd’hui connu pour ses activités artisanales, notamment les activités artisanales liées au travail du métal et au commerce de pièces détachées anciennes dans le quartier de Siang Kong. Ces activités coexistent harmonieusement avec les galeries d’art, les cafés modernes et les espaces créatifs.</p>
                               <p>L’un des principaux attraits de Talat Noi est son caractère multiculturel. Les visiteurs peuvent y découvrir d’anciens sanctuaires chinois, d’anciennes demeures chinoises ainsi qu’une église catholique de style gothique. En parcourant les ruelles décorées de Street Art, ils plongent dans une histoire riche où traditions et modernité se rencontrent avec élégance.</p>

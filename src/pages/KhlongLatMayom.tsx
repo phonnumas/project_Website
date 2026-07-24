@@ -1,6 +1,7 @@
 export default function KhlongLatMayom() {
     return (
-        <main>
+        <main className="community-page-layout">
+            <div className="khlong-lat-mayom-bg-decoration"></div>
             <section id="khlong-lat-mayom" className="community-section">
               <div className="container">
                   <div className="community-header">
@@ -11,28 +12,9 @@ export default function KhlongLatMayom() {
                   
                     <div className="community-page-layout">
 
-                        <div className="community-main-content">
+                        <div className="community-main-content" style={{ paddingTop: '45vh' }}>
                             <div className="community-split">
                       <div className="left-column">
-                          <div className="image-grid-4">
-                              <div className="grid-placeholder">
-                                  <i className="fa-regular fa-image"></i>
-                                  <p>[ Image 1 - Khlong Lat Mayom ]</p>
-                              </div>
-                              <div className="grid-placeholder">
-                                  <i className="fa-regular fa-image"></i>
-                                  <p>[ Image 2 - Khlong Lat Mayom ]</p>
-                              </div>
-                              <div className="grid-placeholder">
-                                  <i className="fa-regular fa-image"></i>
-                                  <p>[ Image 3 - Khlong Lat Mayom ]</p>
-                              </div>
-                              <div className="grid-placeholder">
-                                  <i className="fa-regular fa-image"></i>
-                                  <p>[ Image 4 - Khlong Lat Mayom ]</p>
-                              </div>
-                          </div>
-
                           <div className="content-block">
                               <h3 id="origine">L’origine</h3>
                               <p>Le marché flottant de Khlong Lat Mayom est situé sur le long du canal Lat Mayom, sous-district de Bang Ramad, district de Taling Chan, province de Bangkok. Ce marché se situe sur une superficie d'environ 3.2 hectares, fondé en 2004 par Monsieur Chuan Chuchan. Il avait l'idée de créer un marché pour être une zone de vente de produits agricoles des gens de la communauté et de préserver le style de vie unique du canal du côté de Thonburi.</p>
@@ -59,6 +41,14 @@ export default function KhlongLatMayom() {
                       <div className="right-column">
                           <div className="content-block">
                               <h3 id="produits">Les produits emblématiques de la communauté</h3>
+                              
+                              <div className="image-grid-4">
+                                  <img src="/Mayom_8.jpg" alt="Khlong Lat Mayom - Image 1" className="grid-image" />
+                                  <img src="/Mayom_3.jpg" alt="Khlong Lat Mayom - Image 2" className="grid-image" />
+                                  <img src="/Mayom_5.jpg" alt="Khlong Lat Mayom - Image 3" className="grid-image" />
+                                  <img src="/Mayom_6.jpg" alt="Khlong Lat Mayom - Image 4" className="grid-image" />
+                              </div>
+
                               <div className="list-item">
                                   <h4>1. Des produits OTOP et des fruits transformés</h4>
                                   <p>On peut y voir des produits OTOP (une commune, un produit) par exemple un jus de fruit, un fruit sec et une productivité dans le jardin communautaire. Cequi reflète l'identité agricole de la région.</p>
@@ -79,6 +69,12 @@ export default function KhlongLatMayom() {
 
                           <div className="content-block">
                               <h3 id="mode-de-vie">Le mode de vie et l’identité culturelle</h3>
+                              
+                              <div className="image-grid-4">
+                                  <img src="/Mayom.jpg" alt="Khlong Lat Mayom Lifestyle 1" className="grid-image" />
+                                  <img src="/Mayom_9.jpg" alt="Khlong Lat Mayom Lifestyle 2" className="grid-image" />
+                              </div>
+
                               <p>Les habitants de la communauté de Khlong Lat Mayom vivent encore d’une manière simple au bord du canal. Ils travaillent dans les jardins, cultivent des légumes et des fruits, puis vendent eux-mêmes leurs produits frais sur le marché. Ce marché montre bien le lien entre les habitants et leur mode de vie au bord de l’eau.</p>
                               <p>La communauté est connue pour son marché traditionnel au bord du canal, qu’elle continue de préserver. Elle conserve aussi la cuisine locale et les traditions de la région. Les touristes peuvent découvrir la vie des habitants en faisant une promenade en bateau, en visitant les jardins et en observant le commerce au bord du canal. Grâce à cela, la communauté garde encore aujourd’hui le charme de la culture traditionnelle des canaux.</p>
                           </div>

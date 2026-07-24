@@ -1,6 +1,7 @@
 export default function BanChangMai() {
     return (
-        <main>
+        <main className="community-page-layout">
+            <div className="ban-chang-mai-bg-decoration"></div>
             <section id="ban-chang-mai" className="community-section">
               <div className="container">
                   <div className="community-header">
@@ -11,28 +12,9 @@ export default function BanChangMai() {
                   
                     <div className="community-page-layout">
 
-                        <div className="community-main-content">
+                        <div className="community-main-content" style={{ paddingTop: '45vh' }}>
                             <div className="community-split">
                       <div className="left-column">
-                          <div className="image-grid-4">
-                              <div className="grid-placeholder">
-                                  <i className="fa-regular fa-image"></i>
-                                  <p>[ Image 1 - Ban Chang Mai ]</p>
-                              </div>
-                              <div className="grid-placeholder">
-                                  <i className="fa-regular fa-image"></i>
-                                  <p>[ Image 2 - Ban Chang Mai ]</p>
-                              </div>
-                              <div className="grid-placeholder">
-                                  <i className="fa-regular fa-image"></i>
-                                  <p>[ Image 3 - Ban Chang Mai ]</p>
-                              </div>
-                              <div className="grid-placeholder">
-                                  <i className="fa-regular fa-image"></i>
-                                  <p>[ Image 4 - Ban Chang Mai ]</p>
-                              </div>
-                          </div>
-
                           <div className="content-block">
                               <h3 id="origine">L’origine</h3>
                               <p>La communauté des artisans du bois de Bang Pho, officiellement appelée communauté Pracha Narumit, est un quartier emblématique de Bangkok où se perpétue depuis plusieurs générations un savoir-faire artisanal lié au travail du bois. Surnommée la « rue du bois de Bang Pho », elle constitue aujourd’hui le seul quartier de la capitale où l’ensemble des métiers du bois, de la transformation à la fabrication de meubles et d’objets décoratifs, se concentre sur près d’un kilomètre.</p>
@@ -61,6 +43,14 @@ export default function BanChangMai() {
                       <div className="right-column">
                           <div className="content-block">
                               <h3 id="produits">Les produits emblématiques de la communauté</h3>
+                              
+                              <div className="image-grid-4">
+                                  <img src="/banchangmai_2.jpg" alt="Ban Chang Mai - Image 1" className="grid-image" />
+                                  <img src="/banchangmai_3.jpg" alt="Ban Chang Mai - Image 2" className="grid-image" />
+                                  <img src="/banchangmai_4.jpg" alt="Ban Chang Mai - Image 3" className="grid-image" />
+                                  <img src="/banchangmai_5.jpg" alt="Ban Chang Mai - Image 4" className="grid-image" />
+                              </div>
+
                               <div className="list-item">
                                   <h4>1. Des meubles en bois sur mesure</h4>
                                   <p>Les meubles sont fabriqués selon les besoins des clients, comme des tables, des armoires, des lits, des étagères et du mobilier de bureau. Les clients peuvent choisir les matériaux et le style.</p>

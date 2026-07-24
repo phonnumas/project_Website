@@ -1,6 +1,7 @@
 export default function NangLoeng() {
     return (
-        <main>
+        <main className="community-page-layout">
+            <div className="nang-loeng-bg-decoration"></div>
             <section id="nang-loeng" className="community-section">
               <div className="container">
                   <div className="community-header">
@@ -11,28 +12,9 @@ export default function NangLoeng() {
                   
                     <div className="community-page-layout">
 
-                        <div className="community-main-content">
+                        <div className="community-main-content" style={{ paddingTop: '45vh' }}>
                             <div className="community-split">
                       <div className="left-column">
-                          <div className="image-grid-4">
-                              <div className="grid-placeholder">
-                                  <i className="fa-regular fa-image"></i>
-                                  <p>[ Image 1 - Nang Loeng ]</p>
-                              </div>
-                              <div className="grid-placeholder">
-                                  <i className="fa-regular fa-image"></i>
-                                  <p>[ Image 2 - Nang Loeng ]</p>
-                              </div>
-                              <div className="grid-placeholder">
-                                  <i className="fa-regular fa-image"></i>
-                                  <p>[ Image 3 - Nang Loeng ]</p>
-                              </div>
-                              <div className="grid-placeholder">
-                                  <i className="fa-regular fa-image"></i>
-                                  <p>[ Image 4 - Nang Loeng ]</p>
-                              </div>
-                          </div>
-
                           <div className="content-block">
                               <h3 id="origine">L’origine</h3>
                               <p>La communauté de Nang Loeng est une ancienne communauté située dans le district de Pom Prap Sattru Phai, à Bangkok. Des habitants de différentes origines y vivent, notamment des Chinois, des Vietnamiens, des Môns et des chrétiens. La communauté est également connue pour la préservation de son patrimoine culturel, en particulier le théâtre traditionnel Chatri et les costumes du théâtre comme Khon.</p>
@@ -59,6 +41,13 @@ export default function NangLoeng() {
                       <div className="right-column">
                           <div className="content-block">
                               <h3 id="produits">Les produits emblématiques de la communauté</h3>
+                              
+                              <div className="image-grid-4">
+                                  <img src="/NangLoeng_1.jpg" alt="Nang Loeng - Image 1" className="grid-image" />
+                                  <img src="/NangLoeng_2.jpg" alt="Nang Loeng - Image 2" className="grid-image" />
+                                  <img src="/NangLoeng_3.jpg" alt="Nang Loeng - Image 3" className="grid-image" />
+                                  <img src="/NangLoeng_4.jpg" alt="Nang Loeng - Image 4" className="grid-image" />
+                              </div>
                               <div className="list-item">
                                   <h4>1. La maison Narasin</h4>
                                   <p>C’est un atelier qui fabrique des masques Khon et des costumes de danse traditionnelle thaïlandaise. Les artisans y préservent et transmettent le savoir-faire traditionnel.</p>
@@ -83,6 +72,14 @@ export default function NangLoeng() {
 
                           <div className="content-block">
                               <h3 id="mode-de-vie">Le mode de vie et l’identité culturelle</h3>
+                              
+                              <div className="image-grid-4">
+                                  <img src="/NangLoeng_5.jpg" alt="Nang Loeng Lifestyle 1" className="grid-image" />
+                                  <img src="/NangLoeng_6.jpg" alt="Nang Loeng Lifestyle 2" className="grid-image" />
+                                  <img src="/NangLoeng_7.jpg" alt="Nang Loeng Lifestyle 3" className="grid-image" />
+                                  <img src="/NangLoeng_8.jpg" alt="Nang Loeng Lifestyle 4" className="grid-image" />
+                              </div>
+
                               <p>La communauté de Nang Loeng est une communauté multiculturelle où vivent ensemble des Thaïlandais d’origine chinoise, vietnamienne et môn depuis de nombreuses années.</p>
                               <p>Autrefois, Nang Loeng était un quartier très animé, comparable à Siam Square aujourd’hui. Il était célèbre pour une forme de théâtre traditionnel thaïlandais appelée Lakhon Chatri, un art qui mérite d’être préservé. On y trouve également le pavillon Chalerm Thani, l’un des premiers cinémas de Thaïlande, installé dans un ancien bâtiment en bois.</p>
                               <p>Ce quartier possède une pharmacie traditionnelle datant du règne du roi Rama VI. Vous pourrez également découvrir de nombreuses spécialités culinaires, comme les nouilles hokkiennes, les crêpes vietnamiennes et des desserts thaïlandais traditionnels préparés selon les recettes de la cour royale.</p>
