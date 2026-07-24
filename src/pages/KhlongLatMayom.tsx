@@ -124,6 +124,7 @@ export default function KhlongLatMayom() {
                           <img key={num} src={`/Khlong_Lat_Mayom/LINE_ALBUM_Khlong%20Lat%20Mayom_260724_${num}.jpg`} alt={`Khlong Lat Mayom Gallery ${num}`} />
                       ))}
                   </div>
+                  <p className="mobile-scroll-hint">👈 เลื่อนซ้าย-ขวา เพื่อดูรูปเพิ่มเติม 👉</p>
 
 </div>
 </div>

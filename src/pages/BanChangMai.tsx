@@ -115,6 +115,7 @@ export default function BanChangMai() {
                           <img key={num} src={`/Ban_Chang_Mai/LINE_ALBUM_Ban%20Chang%20Mai_260724_${num}.jpg`} alt={`Ban Chang Mai Gallery ${num}`} />
                       ))}
                   </div>
+                  <p className="mobile-scroll-hint">👈 เลื่อนซ้าย-ขวา เพื่อดูรูปเพิ่มเติม 👉</p>
 
 </div>
 </div>

@@ -178,7 +178,7 @@ function App() {
 
           <footer>
               <div className="container">
-                  <p>&copy; 2024 Carte des communautés de Bangkok. Projet par Maprang et Praew.</p>
+                  <p>&copy; 2026 Regards sur Bangkok Projet de l’université Silpakorn</p>
               </div>
           </footer>
       </div>

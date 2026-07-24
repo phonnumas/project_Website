@@ -926,3 +926,19 @@ html {
     box-shadow: 0 4px 6px rgba(0,0,0,0.1);
     flex-shrink: 0;
 }
+
+.mobile-scroll-hint {
+    display: none;
+    text-align: center;
+    color: var(--accent-terracotta);
+    font-size: 0.9rem;
+    font-weight: bold;
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+
+@media (max-width: 900px) {
+    .mobile-scroll-hint {
+        display: block;
+    }
+}

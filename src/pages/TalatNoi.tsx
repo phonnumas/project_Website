@@ -132,6 +132,7 @@ export default function TalatNoi() {
                           <img key={num} src={`/Talat_Noi/LINE_ALBUM_Talat%20Noi_260724_${num}.jpg`} alt={`Talat Noi Gallery ${num}`} />
                       ))}
                   </div>
+                  <p className="mobile-scroll-hint">👈 เลื่อนซ้าย-ขวา เพื่อดูรูปเพิ่มเติม 👉</p>
 
 </div>
 </div>

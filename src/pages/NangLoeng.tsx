@@ -127,6 +127,7 @@ export default function NangLoeng() {
                           <img key={num} src={`/Nang_Loeng/LINE_ALBUM_Nang%20Loeng_260724_${num}.jpg`} alt={`Nang Loeng Gallery ${num}`} />
                       ))}
                   </div>
+                  <p className="mobile-scroll-hint">👈 เลื่อนซ้าย-ขวา เพื่อดูรูปเพิ่มเติม 👉</p>
 
 </div>
 </div>
