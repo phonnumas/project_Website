@@ -4,7 +4,7 @@ export default function Home() {
             <div className="home-bg-decoration"></div>
             <header id="accueil" className="hero-section">
           <div className="hero-content">
-              <h1 className="main-title">Carte des communautés de Bangkok</h1>
+              <h1 className="main-title">Découvrez les quartiers de Bangkok</h1>
               <h2 className="subtitle">Bienvenue pour un nouveau voyage à Bangkok</h2>
               <div className="intro-text">
                   <p>Lorsque l’on pense à Bangkok, on imagine souvent les temples, le Grand Palais, la cuisine de rue ou les quartiers commerçants animés. Pourtant, derrière la modernité de la capitale thaïlandaise se cachent de nombreuses communautés anciennes, riches en histoire, en culture et en traditions. Ces communautés ne sont pas seulement des destinations touristiques : elles reflètent aussi le mode de vie, l’identité et le savoir-faire transmis de génération en génération.</p>

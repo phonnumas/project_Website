@@ -1,4 +1,28 @@
+import { useRef, useEffect } from 'react';
+
 export default function KudiChin() {
+    const galleryRef = useRef<HTMLDivElement>(null);
+
+    useEffect(() => {
+        const handleWheel = (e: WheelEvent) => {
+            if (galleryRef.current && galleryRef.current.contains(e.target as Node)) {
+                e.preventDefault();
+                galleryRef.current.scrollLeft += e.deltaY;
+            }
+        };
+
+        const currentRef = galleryRef.current;
+        if (currentRef) {
+            currentRef.addEventListener('wheel', handleWheel, { passive: false });
+        }
+
+        return () => {
+            if (currentRef) {
+                currentRef.removeEventListener('wheel', handleWheel);
+            }
+        };
+    }, []);
+
     return (
         <main className="community-page-layout">
             <div className="kudi-chin-bg-decoration"></div>
@@ -47,7 +71,7 @@ export default function KudiChin() {
                                   <img src="/KudiChin_2.jpg" alt="Kudi Chin - Image 2" className="grid-image" />
                                   <img src="/KudiChin_3.jpg" alt="Kudi Chin - Image 3" className="grid-image" />
                                   <img src="/KudiChin_4.jpg" alt="Kudi Chin - Image 4" className="grid-image" />
-                                  <img src="/KudiChin_5.jpg" alt="Kudi Chin - Image 5" className="grid-image" />
+                                  <img src="/KudiChin_5.jpg" alt="Kudi Chin - Image 5" className="grid-image" style={{ objectPosition: 'center 30%' }} />
                               </div>
                               <div className="list-item">
                                   <h4>1. Khanom Farang Kudi Chin</h4>
@@ -90,6 +114,13 @@ export default function KudiChin() {
                           </div>
                       </div>
                   </div>
+                  
+                  <div className="horizontal-scroll-gallery" ref={galleryRef}>
+                      {Array.from({ length: 35 }, (_, i) => i + 1).map(num => (
+                          <img key={num} src={`/Kudi_Chin/LINE_ALBUM_Kudi%20Chin_260724_${num}.jpg`} alt={`Kudi Chin Gallery ${num}`} />
+                      ))}
+                  </div>
+
 </div>
 </div>
 </div>

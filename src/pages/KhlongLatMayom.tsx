@@ -1,4 +1,28 @@
+import { useRef, useEffect } from 'react';
+
 export default function KhlongLatMayom() {
+    const galleryRef = useRef<HTMLDivElement>(null);
+
+    useEffect(() => {
+        const handleWheel = (e: WheelEvent) => {
+            if (galleryRef.current && galleryRef.current.contains(e.target as Node)) {
+                e.preventDefault();
+                galleryRef.current.scrollLeft += e.deltaY;
+            }
+        };
+
+        const currentRef = galleryRef.current;
+        if (currentRef) {
+            currentRef.addEventListener('wheel', handleWheel, { passive: false });
+        }
+
+        return () => {
+            if (currentRef) {
+                currentRef.removeEventListener('wheel', handleWheel);
+            }
+        };
+    }, []);
+
     return (
         <main className="community-page-layout">
             <div className="khlong-lat-mayom-bg-decoration"></div>
@@ -94,6 +118,13 @@ export default function KhlongLatMayom() {
                           </div>
                       </div>
                   </div>
+                  
+                  <div className="horizontal-scroll-gallery" ref={galleryRef}>
+                      {Array.from({ length: 34 }, (_, i) => i + 1).map(num => (
+                          <img key={num} src={`/Khlong_Lat_Mayom/LINE_ALBUM_Khlong%20Lat%20Mayom_260724_${num}.jpg`} alt={`Khlong Lat Mayom Gallery ${num}`} />
+                      ))}
+                  </div>
+
 </div>
 </div>
 </div>

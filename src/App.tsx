@@ -98,7 +98,7 @@ function App() {
                   <div className="sidebar-toggle" onClick={() => setIsSidebarCollapsed(!isSidebarCollapsed)} title="Toggle Sidebar">
                       <i className="fa-solid fa-ship"></i>
                   </div>
-                  <a href="/" className="logo">Carte de Bangkok</a>
+                  <a href="/" className="logo">Regards sur Bangkok</a>
               </div>
               
               <div className="hamburger" onClick={toggleMenu}>

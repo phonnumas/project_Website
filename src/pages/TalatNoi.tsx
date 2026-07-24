@@ -1,4 +1,28 @@
+import { useRef, useEffect } from 'react';
+
 export default function TalatNoi() {
+    const galleryRef = useRef<HTMLDivElement>(null);
+
+    useEffect(() => {
+        const handleWheel = (e: WheelEvent) => {
+            if (galleryRef.current && galleryRef.current.contains(e.target as Node)) {
+                e.preventDefault();
+                galleryRef.current.scrollLeft += e.deltaY;
+            }
+        };
+
+        const currentRef = galleryRef.current;
+        if (currentRef) {
+            currentRef.addEventListener('wheel', handleWheel, { passive: false });
+        }
+
+        return () => {
+            if (currentRef) {
+                currentRef.removeEventListener('wheel', handleWheel);
+            }
+        };
+    }, []);
+
     return (
         <main className="community-page-layout">
             <div className="talat-noi-bg-decoration"></div>
@@ -102,6 +126,13 @@ export default function TalatNoi() {
                           </div>
                       </div>
                   </div>
+                  
+                  <div className="horizontal-scroll-gallery" ref={galleryRef}>
+                      {Array.from({ length: 16 }, (_, i) => i + 1).map(num => (
+                          <img key={num} src={`/Talat_Noi/LINE_ALBUM_Talat%20Noi_260724_${num}.jpg`} alt={`Talat Noi Gallery ${num}`} />
+                      ))}
+                  </div>
+
 </div>
 </div>
 </div>

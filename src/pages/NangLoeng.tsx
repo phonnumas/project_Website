@@ -1,4 +1,28 @@
+import { useRef, useEffect } from 'react';
+
 export default function NangLoeng() {
+    const galleryRef = useRef<HTMLDivElement>(null);
+
+    useEffect(() => {
+        const handleWheel = (e: WheelEvent) => {
+            if (galleryRef.current && galleryRef.current.contains(e.target as Node)) {
+                e.preventDefault();
+                galleryRef.current.scrollLeft += e.deltaY;
+            }
+        };
+
+        const currentRef = galleryRef.current;
+        if (currentRef) {
+            currentRef.addEventListener('wheel', handleWheel, { passive: false });
+        }
+
+        return () => {
+            if (currentRef) {
+                currentRef.removeEventListener('wheel', handleWheel);
+            }
+        };
+    }, []);
+
     return (
         <main className="community-page-layout">
             <div className="nang-loeng-bg-decoration"></div>
@@ -97,6 +121,13 @@ export default function NangLoeng() {
                           </div>
                       </div>
                   </div>
+                  
+                  <div className="horizontal-scroll-gallery" ref={galleryRef}>
+                      {Array.from({ length: 18 }, (_, i) => i + 1).map(num => (
+                          <img key={num} src={`/Nang_Loeng/LINE_ALBUM_Nang%20Loeng_260724_${num}.jpg`} alt={`Nang Loeng Gallery ${num}`} />
+                      ))}
+                  </div>
+
 </div>
 </div>
 </div>

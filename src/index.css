@@ -364,7 +364,7 @@ a:hover {
 
 .grid-image {
     width: 100%;
-    height: 250px;
+    height: 300px;
     object-fit: cover;
     border-radius: 8px;
     border: 4px solid rgba(255, 255, 255, 0.85);
@@ -383,7 +383,7 @@ a:hover {
         gap: 10px;
     }
     .grid-image {
-        height: 150px;
+        height: 180px;
         border-width: 2px;
     }
 }
@@ -459,11 +459,7 @@ a:hover {
 }
 
 .transport-block {
-    background-color: rgba(255, 255, 255, 0.3);
-    padding: 25px;
-    border-radius: 4px;
-    box-shadow: inset 0 0 20px rgba(0,0,0,0.02);
-    border: 1px solid var(--accent-beige);
+    /* Inherits from .content-block to match the block above exactly */
 }
 
 .transport-block ul {
@@ -892,4 +888,41 @@ html {
         width: 45px;
         height: 45px;
     }
+}
+
+/* ==========================================================================
+   Horizontal Image Gallery
+   ========================================================================== */
+.horizontal-scroll-gallery {
+    display: flex;
+    overflow-x: auto;
+    gap: 15px;
+    padding: 20px 0;
+    margin-top: 80px;
+    scrollbar-width: thin;
+    scrollbar-color: var(--accent-terracotta) var(--accent-beige);
+}
+
+.horizontal-scroll-gallery::-webkit-scrollbar {
+    height: 8px;
+}
+
+.horizontal-scroll-gallery::-webkit-scrollbar-track {
+    background: var(--accent-beige);
+    border-radius: 4px;
+}
+
+.horizontal-scroll-gallery::-webkit-scrollbar-thumb {
+    background-color: var(--accent-terracotta);
+    border-radius: 4px;
+}
+
+.horizontal-scroll-gallery img {
+    height: 250px;
+    width: auto;
+    object-fit: cover;
+    object-position: center bottom;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    flex-shrink: 0;
 }
