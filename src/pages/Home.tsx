@@ -42,7 +42,7 @@ export default function Home() {
                       <img key={num} src={`/Homepage/LINE_ALBUM_Homepage_260724_${num}.jpg`} alt={`Homepage Gallery ${num}`} />
                   ))}
               </div>
-              <p className="mobile-scroll-hint">👈 เลื่อนซ้าย-ขวา เพื่อดูรูปเพิ่มเติม 👉</p>
+              <p className="mobile-scroll-hint">👈 Faites glisser pour voir plus de photos 👉</p>
           </div>
       </header>
         </>

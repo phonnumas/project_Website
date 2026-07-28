@@ -115,6 +115,17 @@ export default function KhlongLatMayom() {
                                   1. Depuis la route de Kanchanaphisek, entrez sur la route Bang Ramad environ 1 kilomètre pour atteindre le marché flottant de Khlong Lat Mayom.<br/>
                                   2. Depuis la rue Phutthamonthon 1, entrez sur la route Bang Ramad et continuez tout droit sur environ 1,5 kilomètre et vous atteindrez le marché. Vous pouvez garer votre voiture près du marché flottant.</li>
                               </ul>
+                              <div style={{ marginTop: '20px' }}>
+                                  <iframe
+                                      src="https://maps.google.com/maps?q=Khlong+Lat+Mayom+Floating+Market,+Bangkok&t=&z=15&ie=UTF8&iwloc=&output=embed"
+                                      width="100%"
+                                      height="300"
+                                      style={{ border: 0, borderRadius: '8px' }}
+                                      allowFullScreen={true}
+                                      loading="lazy"
+                                      referrerPolicy="no-referrer-when-downgrade"
+                                  ></iframe>
+                              </div>
                           </div>
                       </div>
                   </div>
@@ -124,7 +135,7 @@ export default function KhlongLatMayom() {
                           <img key={num} src={`/Khlong_Lat_Mayom/LINE_ALBUM_Khlong%20Lat%20Mayom_260724_${num}.jpg`} alt={`Khlong Lat Mayom Gallery ${num}`} />
                       ))}
                   </div>
-                  <p className="mobile-scroll-hint">👈 เลื่อนซ้าย-ขวา เพื่อดูรูปเพิ่มเติม 👉</p>
+                  <p className="mobile-scroll-hint">👈 Faites glisser pour voir plus de photos 👉</p>
 
 </div>
 </div>

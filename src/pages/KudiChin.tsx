@@ -111,18 +111,29 @@ export default function KudiChin() {
                                   <li><strong>En bateau express du Chao Phraya :</strong> Les visiteurs peuvent descendre à l’embarcadère de Rachini ou à celui de Yodpiman, puis prendre un ferry pour rejoindre la communauté de Kudi Chin. Le tarif du bateau varie généralement entre 16 et 30 bahts selon le point de départ.</li>
                                   <li><strong>En voiture particulière :</strong> Il est possible d’accéder à Kudi Chin par Arun Amarin Road ou Itsaraphap Road. Toutefois, les rues à l’intérieur du quartier sont étroites et les places de stationnement sont limitées. Il est donc conseillé de se garer à proximité et de poursuivre la visite à pied.</li>
                               </ul>
+                              <div style={{ marginTop: '20px' }}>
+                                  <iframe
+                                      src="https://maps.google.com/maps?q=Kudi+Chin,+Bangkok&t=&z=15&ie=UTF8&iwloc=&output=embed"
+                                      width="100%"
+                                      height="300"
+                                      style={{ border: 0, borderRadius: '8px' }}
+                                      allowFullScreen={true}
+                                      loading="lazy"
+                                      referrerPolicy="no-referrer-when-downgrade"
+                                  ></iframe>
+                              </div>
                           </div>
                       </div>
                   </div>
                   
                   <div className="horizontal-scroll-gallery" ref={galleryRef}>
                       {Array.from({ length: 35 }, (_, i) => i + 1)
-                          .filter(num => num !== 2)
+                          .filter(num => num !== 2 && num !== 8)
                           .map(num => (
                           <img key={num} src={`/Kudi_Chin/LINE_ALBUM_Kudi%20Chin_260724_${num}.jpg`} alt={`Kudi Chin Gallery ${num}`} />
                       ))}
                   </div>
-                  <p className="mobile-scroll-hint">👈 เลื่อนซ้าย-ขวา เพื่อดูรูปเพิ่มเติม 👉</p>
+                  <p className="mobile-scroll-hint">👈 Faites glisser pour voir plus de photos 👉</p>
 
 </div>
 </div>

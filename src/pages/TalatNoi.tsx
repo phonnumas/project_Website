@@ -123,6 +123,17 @@ export default function TalatNoi() {
                                   <li><strong>En bateau express du Chao Phraya :</strong> Pour profiter des paysages du fleuve, il est possible de descendre à Si Phraya Pier (N3). Le tarif ne dépasse généralement pas 24 bahts selon le point d’embarquement. Talat Noi se situe à environ 750 mètres du quai.</li>
                                   <li><strong>En bus :</strong> Les lignes 1, 35, 3-52, 75, 36 (climatisée) et 108 desservent le quartier. Il est conseillé de descendre sur Charoen Krung Road, à l’arrêt Talat Noi ou à proximité de Si Phraya Pier. Le tarif est généralement compris entre 15 et 25 bahts selon la distance parcourue.</li>
                               </ul>
+                              <div style={{ marginTop: '20px' }}>
+                                  <iframe
+                                      src="https://maps.google.com/maps?q=Talat+Noi,+Bangkok&t=&z=15&ie=UTF8&iwloc=&output=embed"
+                                      width="100%"
+                                      height="300"
+                                      style={{ border: 0, borderRadius: '8px' }}
+                                      allowFullScreen={true}
+                                      loading="lazy"
+                                      referrerPolicy="no-referrer-when-downgrade"
+                                  ></iframe>
+                              </div>
                           </div>
                       </div>
                   </div>
@@ -132,7 +143,7 @@ export default function TalatNoi() {
                           <img key={num} src={`/Talat_Noi/LINE_ALBUM_Talat%20Noi_260724_${num}.jpg`} alt={`Talat Noi Gallery ${num}`} />
                       ))}
                   </div>
-                  <p className="mobile-scroll-hint">👈 เลื่อนซ้าย-ขวา เพื่อดูรูปเพิ่มเติม 👉</p>
+                  <p className="mobile-scroll-hint">👈 Faites glisser pour voir plus de photos 👉</p>
 
 </div>
 </div>

@@ -118,6 +118,17 @@ export default function NangLoeng() {
                                   <li><strong>En bus :</strong> Prenez le bus des lignes S1, 2, A4, 5, 8, 10, 44, 53, 60, 79, 509, 511 (AC), 1-7E, 1-9E, 70E, 3-2E et 4-68. Le tarif est d’environ 15 à 25 bahts, selon la distance. Descendez près du carrefour de Nang Loeng, de la route Ratchadamnoen Nok ou de la route Nakhon Sawan, puis marchez moins de 500 mètres.</li>
                                   <li><strong>En voiture :</strong> Vous pouvez garer le long du chemin Nakhon Sawan ou du chemin Krung Kasem pendant les horaires autorisés. Il est également possible de se garer au temple Somanat Ratchaworawihan, situé à environ 300 à 500 mètres du marché.</li>
                               </ul>
+                              <div style={{ marginTop: '20px' }}>
+                                  <iframe
+                                      src="https://maps.google.com/maps?q=Nang+Loeng+Market,+Bangkok&t=&z=15&ie=UTF8&iwloc=&output=embed"
+                                      width="100%"
+                                      height="300"
+                                      style={{ border: 0, borderRadius: '8px' }}
+                                      allowFullScreen={true}
+                                      loading="lazy"
+                                      referrerPolicy="no-referrer-when-downgrade"
+                                  ></iframe>
+                              </div>
                           </div>
                       </div>
                   </div>
@@ -127,7 +138,7 @@ export default function NangLoeng() {
                           <img key={num} src={`/Nang_Loeng/LINE_ALBUM_Nang%20Loeng_260724_${num}.jpg`} alt={`Nang Loeng Gallery ${num}`} />
                       ))}
                   </div>
-                  <p className="mobile-scroll-hint">👈 เลื่อนซ้าย-ขวา เพื่อดูรูปเพิ่มเติม 👉</p>
+                  <p className="mobile-scroll-hint">👈 Faites glisser pour voir plus de photos 👉</p>
 
 </div>
 </div>

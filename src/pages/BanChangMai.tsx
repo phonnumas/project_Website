@@ -106,6 +106,17 @@ export default function BanChangMai() {
                                   <li><strong>En bus :</strong> Prenez les lignes 16, 30, 32, 49, 50, 65, 66 ou 97. Descendez sur la route Pracharat Sai 1 ou près de la rue Pracha Naruemit. Le tarif est d’environ 8 à 25 bahts, selon le type de bus et la distance.</li>
                                   <li><strong>En bateau :</strong> Prenez le bateau express Chao Phraya (drapeau orange) et descendez à l’embarcadère de Bang Pho. Depuis l’embarcadère, marchez environ 700 à 900 mètres jusqu’à la communauté. Le trajet coûte environ 16 à 30 bahts, selon votre point de départ.</li>
                               </ul>
+                              <div style={{ marginTop: '20px' }}>
+                                  <iframe
+                                      src="https://maps.google.com/maps?q=Pracha+Narumit,+Bangkok&t=&z=15&ie=UTF8&iwloc=&output=embed"
+                                      width="100%"
+                                      height="300"
+                                      style={{ border: 0, borderRadius: '8px' }}
+                                      allowFullScreen={true}
+                                      loading="lazy"
+                                      referrerPolicy="no-referrer-when-downgrade"
+                                  ></iframe>
+                              </div>
                           </div>
                       </div>
                   </div>
@@ -115,7 +126,7 @@ export default function BanChangMai() {
                           <img key={num} src={`/Ban_Chang_Mai/LINE_ALBUM_Ban%20Chang%20Mai_260724_${num}.jpg`} alt={`Ban Chang Mai Gallery ${num}`} />
                       ))}
                   </div>
-                  <p className="mobile-scroll-hint">👈 เลื่อนซ้าย-ขวา เพื่อดูรูปเพิ่มเติม 👉</p>
+                  <p className="mobile-scroll-hint">👈 Faites glisser pour voir plus de photos 👉</p>
 
 </div>
 </div>
