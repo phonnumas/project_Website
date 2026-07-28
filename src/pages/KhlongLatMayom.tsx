@@ -117,7 +117,7 @@ export default function KhlongLatMayom() {
                               </ul>
                               <div style={{ marginTop: '20px' }}>
                                   <iframe
-                                      src="https://maps.google.com/maps?q=Khlong+Lat+Mayom+Floating+Market,+Bangkok&t=&z=15&ie=UTF8&iwloc=&output=embed"
+                                      src="https://maps.google.com/maps?q=Khlong+Lat+Mayom+Floating+Market,+Bangkok&t=&z=15&ie=UTF8&iwloc=&hl=fr&output=embed"
                                       width="100%"
                                       height="300"
                                       style={{ border: 0, borderRadius: '8px' }}
