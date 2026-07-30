@@ -84,8 +84,6 @@ function App() {
             e.preventDefault();
             setOpenDropdown(path);
         }
-        // Close mobile menu when a main topic is clicked
-        setIsMobileMenuOpen(false);
     };
 
     return (
