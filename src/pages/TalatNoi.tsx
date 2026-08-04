@@ -106,8 +106,8 @@ export default function TalatNoi() {
                               <h3 id="mode-de-vie">Le mode de vie et l’identité culturelle</h3>
                               
                               <div className="image-grid-4">
-                                  <img src="/TalatNoi_5.jpg" alt="Talat Noi Lifestyle 1" className="grid-image" />
-                                  <img src="/TalatNoi_6.jpg" alt="Talat Noi Lifestyle 2" className="grid-image" />
+                                  <img src="/TalatNoi_6.jpg" alt="Talat Noi Lifestyle 1" className="grid-image" />
+                                  <img src="/Talat_Noi/S__55312386.jpg" alt="Talat Noi Lifestyle 2" className="grid-image" />
                               </div>
 
                               <p>Surnommé Talak Kia par les habitants d’origine chinoise, Talat Noi est un quartier historique situé sur les rives du fleuve Chao Phraya. Malgré l’évolution rapide de Bangkok, le quartier a su préserver son mode de vie traditionnel ainsi que le charme de son patrimoine culturel.</p>
