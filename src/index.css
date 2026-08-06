@@ -93,8 +93,8 @@ a:hover {
     position: fixed;
     top: 0;
     left: 0;
+    bottom: 0;
     width: 280px;
-    height: 100vh;
     z-index: 1000;
     border-right: 1px solid var(--accent-beige);
     box-shadow: 2px 0 10px rgba(0,0,0,0.05);
@@ -113,10 +113,16 @@ a:hover {
     }
     .navbar.collapsed .nav-header-row {
         justify-content: center;
+        align-items: center;
     }
     .navbar.collapsed .nav-container {
         padding: 40px 0;
         align-items: center;
+    }
+    .navbar .nav-header-row {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
     }
 }
 
@@ -975,8 +981,7 @@ html {
     }
     
     .sidebar-toggle {
-        display: block;
-        pointer-events: none; /* Disable click on mobile since it's just decorative */
+        display: none;
     }
     .main-content-wrapper {
         margin-left: 0;

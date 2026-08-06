@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom';
 import ZoomableImage from '../components/ZoomableImage';
-import { useEffect, useRef } from 'react';
+import { useEffect } from 'react';
 
 export default function Home() {
     const communities = [
@@ -11,43 +11,7 @@ export default function Home() {
         { name: "Kudi Chin", path: "/kudi-chin", image: "/KudiChin.jpg", tag: "Héritage portugais" }
     ];
 
-    const horizontalRef = useRef<HTMLDivElement>(null);
-    const isDown = useRef(false);
-    const startX = useRef(0);
-    const scrollLeftPos = useRef(0);
 
-    const handleMouseDown = (e: React.MouseEvent) => {
-        isDown.current = true;
-        if (horizontalRef.current) {
-            horizontalRef.current.style.cursor = 'grabbing';
-        }
-        document.body.style.userSelect = 'none';
-        startX.current = e.clientX;
-        scrollLeftPos.current = window.scrollX;
-    };
-
-    const handleMouseLeave = () => {
-        isDown.current = false;
-        if (horizontalRef.current) {
-            horizontalRef.current.style.cursor = 'grab';
-        }
-        document.body.style.userSelect = 'auto';
-    };
-
-    const handleMouseUp = () => {
-        isDown.current = false;
-        if (horizontalRef.current) {
-            horizontalRef.current.style.cursor = 'grab';
-        }
-        document.body.style.userSelect = 'auto';
-    };
-
-    const handleMouseMove = (e: React.MouseEvent) => {
-        if (!isDown.current) return;
-        e.preventDefault();
-        const walk = (e.clientX - startX.current) * 1.5; // Scroll speed multiplier
-        window.scrollTo(scrollLeftPos.current - walk, window.scrollY);
-    };
 
     useEffect(() => {
         const handleWheel = (e: WheelEvent) => {
@@ -71,15 +35,7 @@ export default function Home() {
         <>
             <div className="home-bg-decoration"></div>
             <header id="accueil" className="hero-section">
-                <div 
-                    className="hero-content horizontal-page-scroll" 
-                    ref={horizontalRef}
-                    onMouseDown={handleMouseDown}
-                    onMouseLeave={handleMouseLeave}
-                    onMouseUp={handleMouseUp}
-                    onMouseMove={handleMouseMove}
-                    style={{ cursor: 'grab' }}
-                >
+                <div className="hero-content horizontal-page-scroll">
                     
                     {/* Column 1: Intro Text */}
                     <div className="home-col-intro">

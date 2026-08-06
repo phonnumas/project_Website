@@ -64,7 +64,7 @@ function ScrollToTopButton() {
 
 function App() {
     const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
-    const [isSidebarCollapsed, setIsSidebarCollapsed] = useState(false);
+    const [isSidebarCollapsed, setIsSidebarCollapsed] = useState(true);
     const { pathname } = useLocation();
     const [openDropdown, setOpenDropdown] = useState<string | null>(pathname);
 
@@ -94,7 +94,7 @@ function App() {
                 <div className="nav-container">
                     <div className="nav-header-row">
                         <div className="sidebar-toggle" onClick={() => setIsSidebarCollapsed(!isSidebarCollapsed)} title="Toggle Sidebar">
-                            <i className="fa-solid fa-ship"></i>
+                            <i className="fa-solid fa-bars"></i>
                         </div>
                         <a href="/" className="logo">Regards sur Bangkok</a>
                     </div>
