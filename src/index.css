@@ -38,6 +38,12 @@ body {
     line-height: 1.7;
 }
 
+@media (min-width: 901px) {
+    body {
+        zoom: 0.9;
+    }
+}
+
 #root {
     background-color: var(--bg-color);
     /* Noise texture for old paper look */
@@ -304,7 +310,7 @@ a:hover {
 @media (min-width: 769px) {
     #accueil {
         min-width: max-content;
-        height: 100vh;
+        min-height: 100vh;
     }
 }
 
