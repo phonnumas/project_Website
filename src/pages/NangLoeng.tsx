@@ -1,27 +1,7 @@
-import { useRef, useEffect } from 'react';
+import ZoomableImage from '../components/ZoomableImage';
+import AutoScrollGallery from '../components/AutoScrollGallery';
 
 export default function NangLoeng() {
-    const galleryRef = useRef<HTMLDivElement>(null);
-
-    useEffect(() => {
-        const handleWheel = (e: WheelEvent) => {
-            if (galleryRef.current && galleryRef.current.contains(e.target as Node)) {
-                e.preventDefault();
-                galleryRef.current.scrollLeft += e.deltaY;
-            }
-        };
-
-        const currentRef = galleryRef.current;
-        if (currentRef) {
-            currentRef.addEventListener('wheel', handleWheel, { passive: false });
-        }
-
-        return () => {
-            if (currentRef) {
-                currentRef.removeEventListener('wheel', handleWheel);
-            }
-        };
-    }, []);
 
     return (
         <main className="community-page-layout">
@@ -66,12 +46,12 @@ export default function NangLoeng() {
                           <div className="content-block">
                               <h3 id="produits">Les produits emblématiques de la communauté</h3>
                               
-                              <div className="image-grid-4">
-                                  <img src="/NangLoeng_1.jpg" alt="Nang Loeng - Image 1" className="grid-image" />
-                                  <img src="/NangLoeng_2.jpg" alt="Nang Loeng - Image 2" className="grid-image" />
-                                  <img src="/NangLoeng_3.jpg" alt="Nang Loeng - Image 3" className="grid-image" />
-                                  <img src="/NangLoeng_4.jpg" alt="Nang Loeng - Image 4" className="grid-image" />
-                              </div>
+                              <AutoScrollGallery className="image-grid-4">
+                                  <ZoomableImage src="/NangLoeng_1.jpg" alt="Nang Loeng - Image 1" className="grid-image" />
+                                  <ZoomableImage src="/NangLoeng_2.jpg" alt="Nang Loeng - Image 2" className="grid-image" />
+                                  <ZoomableImage src="/NangLoeng_3.jpg" alt="Nang Loeng - Image 3" className="grid-image" />
+                                  <ZoomableImage src="/NangLoeng_4.jpg" alt="Nang Loeng - Image 4" className="grid-image" />
+                              </AutoScrollGallery>
                               <div className="list-item">
                                   <h4>1. La maison Narasin</h4>
                                   <p>C’est un atelier qui fabrique des masques Khon et des costumes de danse traditionnelle thaïlandaise. Les artisans y préservent et transmettent le savoir-faire traditionnel.</p>
@@ -97,12 +77,12 @@ export default function NangLoeng() {
                           <div className="content-block">
                               <h3 id="mode-de-vie">Le mode de vie et l’identité culturelle</h3>
                               
-                              <div className="image-grid-4">
-                                  <img src="/NangLoeng_5.jpg" alt="Nang Loeng Lifestyle 1" className="grid-image" />
-                                  <img src="/NangLoeng_6.jpg" alt="Nang Loeng Lifestyle 2" className="grid-image" />
-                                  <img src="/NangLoeng_7.jpg" alt="Nang Loeng Lifestyle 3" className="grid-image" />
-                                  <img src="/NangLoeng_8.jpg" alt="Nang Loeng Lifestyle 4" className="grid-image" />
-                              </div>
+                              <AutoScrollGallery className="image-grid-4">
+                                  <ZoomableImage src="/NangLoeng_5.jpg" alt="Nang Loeng Lifestyle 1" className="grid-image" />
+                                  <ZoomableImage src="/NangLoeng_6.jpg" alt="Nang Loeng Lifestyle 2" className="grid-image" />
+                                  <ZoomableImage src="/NangLoeng_7.jpg" alt="Nang Loeng Lifestyle 3" className="grid-image" />
+                                  <ZoomableImage src="/NangLoeng_8.jpg" alt="Nang Loeng Lifestyle 4" className="grid-image" />
+                              </AutoScrollGallery>
 
                               <p>La communauté de Nang Loeng est une communauté multiculturelle où vivent ensemble des Thaïlandais d’origine chinoise, vietnamienne et môn depuis de nombreuses années.</p>
                               <p>Autrefois, Nang Loeng était un quartier très animé, comparable à Siam Square aujourd’hui. Il était célèbre pour une forme de théâtre traditionnel thaïlandais appelée Lakhon Chatri, un art qui mérite d’être préservé. On y trouve également le pavillon Chalerm Thani, l’un des premiers cinémas de Thaïlande, installé dans un ancien bâtiment en bois.</p>
@@ -133,11 +113,11 @@ export default function NangLoeng() {
                       </div>
                   </div>
                   
-                  <div className="horizontal-scroll-gallery" ref={galleryRef}>
+                  <AutoScrollGallery>
                       {Array.from({ length: 18 }, (_, i) => i + 1).map(num => (
-                          <img key={num} src={`/Nang_Loeng/LINE_ALBUM_Nang%20Loeng_260724_${num}.jpg`} alt={`Nang Loeng Gallery ${num}`} />
+                          <ZoomableImage key={num} src={`/Nang_Loeng/LINE_ALBUM_Nang%20Loeng_260724_${num}.jpg`} alt={`Nang Loeng Gallery ${num}`} />
                       ))}
-                  </div>
+                  </AutoScrollGallery>
                   <p className="mobile-scroll-hint">👈 Faites glisser pour voir plus de photos 👉</p>
 
 </div>

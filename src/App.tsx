@@ -163,7 +163,7 @@ function App() {
                 </div>
             </nav>
 
-            <div className={`main-content-wrapper ${isSidebarCollapsed ? 'expanded' : ''}`}>
+            <div className={`main-content-wrapper ${isSidebarCollapsed ? 'expanded' : ''} ${pathname === '/' ? 'home-layout' : ''}`}>
                 <Routes>
                     <Route path="/" element={<Home />} />
                     <Route path="/nang-loeng" element={<NangLoeng />} />

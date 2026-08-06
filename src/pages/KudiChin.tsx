@@ -1,27 +1,7 @@
-import { useRef, useEffect } from 'react';
+import ZoomableImage from '../components/ZoomableImage';
+import AutoScrollGallery from '../components/AutoScrollGallery';
 
 export default function KudiChin() {
-    const galleryRef = useRef<HTMLDivElement>(null);
-
-    useEffect(() => {
-        const handleWheel = (e: WheelEvent) => {
-            if (galleryRef.current && galleryRef.current.contains(e.target as Node)) {
-                e.preventDefault();
-                galleryRef.current.scrollLeft += e.deltaY;
-            }
-        };
-
-        const currentRef = galleryRef.current;
-        if (currentRef) {
-            currentRef.addEventListener('wheel', handleWheel, { passive: false });
-        }
-
-        return () => {
-            if (currentRef) {
-                currentRef.removeEventListener('wheel', handleWheel);
-            }
-        };
-    }, []);
 
     return (
         <main className="community-page-layout">
@@ -67,12 +47,12 @@ export default function KudiChin() {
                           <div className="content-block">
                               <h3 id="produits">Les produits emblématiques de la communauté</h3>
                               
-                              <div className="image-grid-4">
-                                  <img src="/KudiChin_2.jpg" alt="Kudi Chin - Image 2" className="grid-image" />
-                                  <img src="/KudiChin_3.jpg" alt="Kudi Chin - Image 3" className="grid-image" />
-                                  <img src="/KudiChin_4.jpg" alt="Kudi Chin - Image 4" className="grid-image" />
-                                  <img src="/KudiChin_5.jpg" alt="Kudi Chin - Image 5" className="grid-image" style={{ objectPosition: 'center 30%' }} />
-                              </div>
+                              <AutoScrollGallery className="image-grid-4">
+                                  <ZoomableImage src="/KudiChin_2.jpg" alt="Kudi Chin - Image 2" className="grid-image" />
+                                  <ZoomableImage src="/KudiChin_3.jpg" alt="Kudi Chin - Image 3" className="grid-image" />
+                                  <ZoomableImage src="/KudiChin_4.jpg" alt="Kudi Chin - Image 4" className="grid-image" />
+                                  <ZoomableImage src="/KudiChin_5.jpg" alt="Kudi Chin - Image 5" className="grid-image" style={{ objectPosition: 'center 30%' }} />
+                              </AutoScrollGallery>
                               <div className="list-item">
                                   <h4>1. Khanom Farang Kudi Chin</h4>
                                   <p>Cette pâtisserie traditionnelle est l’un des symboles de la communauté. Inspirée de l’influence portugaise, elle possède une texture moelleuse et un parfum délicat. Elle est généralement décorée de raisins secs, de fruits confits ou de fruits séchés. Elle constitue également un souvenir incontournable pour les visiteurs.</p>
@@ -94,10 +74,10 @@ export default function KudiChin() {
                           <div className="content-block">
                               <h3 id="mode-de-vie">Le mode de vie et l’identité culturelle</h3>
                               
-                              <div className="image-grid-4">
-                                  <img src="/KudiChin_1.jpg" alt="Kudi Chin Lifestyle 1" className="grid-image" />
-                                  <img src="/KudiChin_51.jpg" alt="Kudi Chin Lifestyle 2" className="grid-image" />
-                              </div>
+                              <AutoScrollGallery className="image-grid-4">
+                                  <ZoomableImage src="/KudiChin_1.jpg" alt="Kudi Chin Lifestyle 1" className="grid-image" />
+                                  <ZoomableImage src="/KudiChin_51.jpg" alt="Kudi Chin Lifestyle 2" className="grid-image" />
+                              </AutoScrollGallery>
 
                               <p>Les habitants de Kudi Chin continuent de mener un mode de vie traditionnel. Beaucoup exercent des activités commerciales ou se consacrent à la préparation de plats et de pâtisseries traditionnels dont les recettes ont été transmises au sein des familles depuis plusieurs générations. De nombreuses familles utilisent encore les recettes et les méthodes de fabrication transmises de génération en génération, ce qui permet de préserver le patrimoine culinaire local.</p>
                               <p>L’identité de la communauté repose sur la coexistence et le mélange harmonieux des cultures thaïlandaise, chinoise et portugaise. Cette diversité se reflète dans la gastronomie, l’architecture, les lieux de culte et le quotidien des habitants. Grâce à cette richesse culturelle, Kudi Chin demeure aujourd’hui une communauté multiculturelle pleine de charme et d’une grande valeur historique à Bangkok.</p>
@@ -126,13 +106,13 @@ export default function KudiChin() {
                       </div>
                   </div>
                   
-                  <div className="horizontal-scroll-gallery" ref={galleryRef}>
+                  <AutoScrollGallery>
                       {Array.from({ length: 35 }, (_, i) => i + 1)
                           .filter(num => num !== 2 && num !== 8)
                           .map(num => (
-                          <img key={num} src={`/Kudi_Chin/LINE_ALBUM_Kudi%20Chin_260724_${num}.jpg`} alt={`Kudi Chin Gallery ${num}`} />
+                          <ZoomableImage key={num} src={`/Kudi_Chin/LINE_ALBUM_Kudi%20Chin_260724_${num}.jpg`} alt={`Kudi Chin Gallery ${num}`} />
                       ))}
-                  </div>
+                  </AutoScrollGallery>
                   <p className="mobile-scroll-hint">👈 Faites glisser pour voir plus de photos 👉</p>
 
 </div>

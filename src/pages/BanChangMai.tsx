@@ -1,27 +1,7 @@
-import { useRef, useEffect } from 'react';
+import ZoomableImage from '../components/ZoomableImage';
+import AutoScrollGallery from '../components/AutoScrollGallery';
 
 export default function BanChangMai() {
-    const galleryRef = useRef<HTMLDivElement>(null);
-
-    useEffect(() => {
-        const handleWheel = (e: WheelEvent) => {
-            if (galleryRef.current && galleryRef.current.contains(e.target as Node)) {
-                e.preventDefault();
-                galleryRef.current.scrollLeft += e.deltaY;
-            }
-        };
-
-        const currentRef = galleryRef.current;
-        if (currentRef) {
-            currentRef.addEventListener('wheel', handleWheel, { passive: false });
-        }
-
-        return () => {
-            if (currentRef) {
-                currentRef.removeEventListener('wheel', handleWheel);
-            }
-        };
-    }, []);
 
     return (
         <main className="community-page-layout">
@@ -68,12 +48,12 @@ export default function BanChangMai() {
                           <div className="content-block">
                               <h3 id="produits">Les produits emblématiques de la communauté</h3>
                               
-                              <div className="image-grid-4">
-                                  <img src="/banchangmai_2.jpg" alt="Ban Chang Mai - Image 1" className="grid-image" />
-                                  <img src="/banchangmai_3.jpg" alt="Ban Chang Mai - Image 2" className="grid-image" />
-                                  <img src="/banchangmai_4.jpg" alt="Ban Chang Mai - Image 3" className="grid-image" />
-                                  <img src="/banchangmai_5.jpg" alt="Ban Chang Mai - Image 4" className="grid-image" />
-                              </div>
+                              <AutoScrollGallery className="image-grid-4">
+                                  <ZoomableImage src="/banchangmai_2.jpg" alt="Ban Chang Mai - Image 1" className="grid-image" />
+                                  <ZoomableImage src="/banchangmai_3.jpg" alt="Ban Chang Mai - Image 2" className="grid-image" />
+                                  <ZoomableImage src="/banchangmai_4.jpg" alt="Ban Chang Mai - Image 3" className="grid-image" />
+                                  <ZoomableImage src="/banchangmai_5.jpg" alt="Ban Chang Mai - Image 4" className="grid-image" />
+                              </AutoScrollGallery>
 
                               <div className="list-item">
                                   <h4>1. Des meubles en bois sur mesure</h4>
@@ -121,11 +101,11 @@ export default function BanChangMai() {
                       </div>
                   </div>
                   
-                  <div className="horizontal-scroll-gallery" ref={galleryRef}>
+                  <AutoScrollGallery>
                       {Array.from({ length: 16 }, (_, i) => i + 1).map(num => (
-                          <img key={num} src={`/Ban_Chang_Mai/LINE_ALBUM_Ban%20Chang%20Mai_260724_${num}.jpg`} alt={`Ban Chang Mai Gallery ${num}`} />
+                          <ZoomableImage key={num} src={`/Ban_Chang_Mai/LINE_ALBUM_Ban%20Chang%20Mai_260724_${num}.jpg`} alt={`Ban Chang Mai Gallery ${num}`} />
                       ))}
-                  </div>
+                  </AutoScrollGallery>
                   <p className="mobile-scroll-hint">👈 Faites glisser pour voir plus de photos 👉</p>
 
 </div>

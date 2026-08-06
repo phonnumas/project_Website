@@ -1,27 +1,7 @@
-import { useRef, useEffect } from 'react';
+import ZoomableImage from '../components/ZoomableImage';
+import AutoScrollGallery from '../components/AutoScrollGallery';
 
 export default function KhlongLatMayom() {
-    const galleryRef = useRef<HTMLDivElement>(null);
-
-    useEffect(() => {
-        const handleWheel = (e: WheelEvent) => {
-            if (galleryRef.current && galleryRef.current.contains(e.target as Node)) {
-                e.preventDefault();
-                galleryRef.current.scrollLeft += e.deltaY;
-            }
-        };
-
-        const currentRef = galleryRef.current;
-        if (currentRef) {
-            currentRef.addEventListener('wheel', handleWheel, { passive: false });
-        }
-
-        return () => {
-            if (currentRef) {
-                currentRef.removeEventListener('wheel', handleWheel);
-            }
-        };
-    }, []);
 
     return (
         <main className="community-page-layout">
@@ -66,12 +46,12 @@ export default function KhlongLatMayom() {
                           <div className="content-block">
                               <h3 id="produits">Les produits emblématiques de la communauté</h3>
                               
-                              <div className="image-grid-4">
-                                  <img src="/Mayom_8.jpg" alt="Khlong Lat Mayom - Image 1" className="grid-image" />
-                                  <img src="/Mayom_3.jpg" alt="Khlong Lat Mayom - Image 2" className="grid-image" />
-                                  <img src="/Mayom_5.jpg" alt="Khlong Lat Mayom - Image 3" className="grid-image" />
-                                  <img src="/Mayom_6.jpg" alt="Khlong Lat Mayom - Image 4" className="grid-image" />
-                              </div>
+                              <AutoScrollGallery className="image-grid-4">
+                                  <ZoomableImage src="/Mayom_8.jpg" alt="Khlong Lat Mayom - Image 1" className="grid-image" />
+                                  <ZoomableImage src="/Mayom_3.jpg" alt="Khlong Lat Mayom - Image 2" className="grid-image" />
+                                  <ZoomableImage src="/Mayom_5.jpg" alt="Khlong Lat Mayom - Image 3" className="grid-image" />
+                                  <ZoomableImage src="/Mayom_6.jpg" alt="Khlong Lat Mayom - Image 4" className="grid-image" />
+                              </AutoScrollGallery>
 
                               <div className="list-item">
                                   <h4>1. Des produits OTOP et des fruits transformés</h4>
@@ -94,10 +74,10 @@ export default function KhlongLatMayom() {
                           <div className="content-block">
                               <h3 id="mode-de-vie">Le mode de vie et l’identité culturelle</h3>
                               
-                              <div className="image-grid-4">
-                                  <img src="/Mayom.jpg" alt="Khlong Lat Mayom Lifestyle 1" className="grid-image" />
-                                  <img src="/Mayom_9.jpg" alt="Khlong Lat Mayom Lifestyle 2" className="grid-image" />
-                              </div>
+                              <AutoScrollGallery className="image-grid-4">
+                                  <ZoomableImage src="/Mayom.jpg" alt="Khlong Lat Mayom Lifestyle 1" className="grid-image" />
+                                  <ZoomableImage src="/Mayom_9.jpg" alt="Khlong Lat Mayom Lifestyle 2" className="grid-image" />
+                              </AutoScrollGallery>
 
                               <p>Les habitants de la communauté de Khlong Lat Mayom vivent encore d’une manière simple au bord du canal. Ils travaillent dans les jardins, cultivent des légumes et des fruits, puis vendent eux-mêmes leurs produits frais sur le marché. Ce marché montre bien le lien entre les habitants et leur mode de vie au bord de l’eau.</p>
                               <p>La communauté est connue pour son marché traditionnel au bord du canal, qu’elle continue de préserver. Elle conserve aussi la cuisine locale et les traditions de la région. Les touristes peuvent découvrir la vie des habitants en faisant une promenade en bateau, en visitant les jardins et en observant le commerce au bord du canal. Grâce à cela, la communauté garde encore aujourd’hui le charme de la culture traditionnelle des canaux.</p>
@@ -130,11 +110,11 @@ export default function KhlongLatMayom() {
                       </div>
                   </div>
                   
-                  <div className="horizontal-scroll-gallery" ref={galleryRef}>
+                  <AutoScrollGallery>
                       {Array.from({ length: 34 }, (_, i) => i + 1).map(num => (
-                          <img key={num} src={`/Khlong_Lat_Mayom/LINE_ALBUM_Khlong%20Lat%20Mayom_260724_${num}.jpg`} alt={`Khlong Lat Mayom Gallery ${num}`} />
+                          <ZoomableImage key={num} src={`/Khlong_Lat_Mayom/LINE_ALBUM_Khlong%20Lat%20Mayom_260724_${num}.jpg`} alt={`Khlong Lat Mayom Gallery ${num}`} />
                       ))}
-                  </div>
+                  </AutoScrollGallery>
                   <p className="mobile-scroll-hint">👈 Faites glisser pour voir plus de photos 👉</p>
 
 </div>

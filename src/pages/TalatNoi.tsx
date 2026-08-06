@@ -1,27 +1,7 @@
-import { useRef, useEffect } from 'react';
+import ZoomableImage from '../components/ZoomableImage';
+import AutoScrollGallery from '../components/AutoScrollGallery';
 
 export default function TalatNoi() {
-    const galleryRef = useRef<HTMLDivElement>(null);
-
-    useEffect(() => {
-        const handleWheel = (e: WheelEvent) => {
-            if (galleryRef.current && galleryRef.current.contains(e.target as Node)) {
-                e.preventDefault();
-                galleryRef.current.scrollLeft += e.deltaY;
-            }
-        };
-
-        const currentRef = galleryRef.current;
-        if (currentRef) {
-            currentRef.addEventListener('wheel', handleWheel, { passive: false });
-        }
-
-        return () => {
-            if (currentRef) {
-                currentRef.removeEventListener('wheel', handleWheel);
-            }
-        };
-    }, []);
 
     return (
         <main className="community-page-layout">
@@ -74,12 +54,12 @@ export default function TalatNoi() {
                           <div className="content-block">
                               <h3 id="produits">Les produits emblématiques de la communauté</h3>
                               
-                              <div className="image-grid-4">
-                                  <img src="/TalatNoi_1.jpg" alt="Talat Noi - Image 1" className="grid-image" />
-                                  <img src="/TalatNoi_2.jpg" alt="Talat Noi - Image 2" className="grid-image" />
-                                  <img src="/TalatNoi_3.jpg" alt="Talat Noi - Image 3" className="grid-image" />
-                                  <img src="/TalatNoi_4.jpg" alt="Talat Noi - Image 4" className="grid-image" />
-                              </div>
+                              <AutoScrollGallery className="image-grid-4">
+                                  <ZoomableImage src="/TalatNoi_1.jpg" alt="Talat Noi - Image 1" className="grid-image" />
+                                  <ZoomableImage src="/TalatNoi_2.jpg" alt="Talat Noi - Image 2" className="grid-image" />
+                                  <ZoomableImage src="/TalatNoi_3.jpg" alt="Talat Noi - Image 3" className="grid-image" />
+                                  <ZoomableImage src="/TalatNoi_4.jpg" alt="Talat Noi - Image 4" className="grid-image" />
+                              </AutoScrollGallery>
                               <div className="list-item">
                                   <h4>1. Les coussins d’offrande de la boutique Heng Seng</h4>
                                   <p>La boutique Heng Seng est aujourd’hui le dernier atelier de Thaïlande spécialisé dans la fabrication traditionnelle de coussins destinés aux rites et cérémonies traditionnels chinois. Ces objets représentent un important héritage culturel de la communauté chinoise.</p>
@@ -105,10 +85,10 @@ export default function TalatNoi() {
                           <div className="content-block">
                               <h3 id="mode-de-vie">Le mode de vie et l’identité culturelle</h3>
                               
-                              <div className="image-grid-4">
-                                  <img src="/TalatNoi_6.jpg" alt="Talat Noi Lifestyle 1" className="grid-image" />
-                                  <img src="/Talat_Noi/S__55312386.jpg" alt="Talat Noi Lifestyle 2" className="grid-image" />
-                              </div>
+                              <AutoScrollGallery className="image-grid-4">
+                                  <ZoomableImage src="/TalatNoi_6.jpg" alt="Talat Noi Lifestyle 1" className="grid-image" />
+                                  <ZoomableImage src="/Talat_Noi/S__55312386.jpg" alt="Talat Noi Lifestyle 2" className="grid-image" />
+                              </AutoScrollGallery>
 
                               <p>Surnommé Talak Kia par les habitants d’origine chinoise, Talat Noi est un quartier historique situé sur les rives du fleuve Chao Phraya. Malgré l’évolution rapide de Bangkok, le quartier a su préserver son mode de vie traditionnel ainsi que le charme de son patrimoine culturel.</p>
                               <p>Ancien quartier commerçant lié au transport fluvial, Talat Noi est aujourd’hui connu pour ses activités artisanales, notamment les activités artisanales liées au travail du métal et au commerce de pièces détachées anciennes dans le quartier de Siang Kong. Ces activités coexistent harmonieusement avec les galeries d’art, les cafés modernes et les espaces créatifs.</p>
@@ -138,11 +118,11 @@ export default function TalatNoi() {
                       </div>
                   </div>
                   
-                  <div className="horizontal-scroll-gallery" ref={galleryRef}>
-                      {Array.from({ length: 16 }, (_, i) => i + 1).map(num => (
-                          <img key={num} src={`/Talat_Noi/LINE_ALBUM_Talat%20Noi_260724_${num}.jpg`} alt={`Talat Noi Gallery ${num}`} />
+                  <AutoScrollGallery>
+                      {Array.from({ length: 39 }, (_, i) => i + 1).map(num => (
+                          <ZoomableImage key={num} src={`/Talat_Noi/LINE_ALBUM_Talat%20Noi_260724_${num}.jpg`} alt={`Talat Noi Gallery ${num}`} />
                       ))}
-                  </div>
+                  </AutoScrollGallery>
                   <p className="mobile-scroll-hint">👈 Faites glisser pour voir plus de photos 👉</p>
 
 </div>

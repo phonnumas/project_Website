@@ -257,6 +257,12 @@ a:hover {
     transition: margin-left 0.3s ease;
 }
 
+@media (min-width: 769px) {
+    .main-content-wrapper.home-layout {
+        min-width: max-content;
+    }
+}
+
 @media (min-width: 901px) {
     .main-content-wrapper.expanded {
         margin-left: 80px;
@@ -290,6 +296,166 @@ a:hover {
 .hero-content {
     max-width: 800px;
     margin: 0 auto;
+}
+
+/* ==========================================================================
+   Horizontal Page Scroll (Homepage)
+   ========================================================================== */
+@media (min-width: 769px) {
+    #accueil {
+        min-width: max-content;
+        height: 100vh;
+    }
+}
+
+.horizontal-page-scroll {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    min-width: max-content;
+    gap: 60px;
+    padding-bottom: 20px;
+}
+
+.home-col-intro {
+    min-width: 600px;
+    max-width: 800px;
+    flex-shrink: 0;
+    scroll-snap-align: start;
+    text-align: left;
+}
+
+.home-col-cards {
+    min-width: 800px;
+    flex-shrink: 0;
+    scroll-snap-align: start;
+}
+
+.home-col-gallery {
+    min-width: 600px;
+    width: 600px;
+    max-width: 600px;
+    flex-shrink: 0;
+    scroll-snap-align: start;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.home-masonry-gallery.marquee-wrapper {
+    display: flex;
+    gap: 20px;
+    width: 100%;
+    height: 90vh; /* Adjust height so it fits well on screen */
+    overflow: hidden;
+    position: relative;
+    pointer-events: none; /* Let pointer events pass if not needed, but wait, ZoomableImage needs clicks */
+}
+
+/* Allow clicking images */
+.home-masonry-gallery.marquee-wrapper .clickable-image {
+    pointer-events: auto;
+}
+
+.marquee-col {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+.marquee-content {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    will-change: transform;
+}
+
+.scroll-up .marquee-content {
+    animation: marqueeUp 25s linear infinite;
+}
+
+.scroll-down .marquee-content {
+    animation: marqueeDown 25s linear infinite;
+}
+
+/* Pause on hover */
+.marquee-wrapper:hover .marquee-content {
+    animation-play-state: paused;
+}
+
+@keyframes marqueeUp {
+    0% { transform: translateY(0); }
+    100% { transform: translateY(calc(-50% - 10px)); } /* -50% of the total height, minus half of the gap to align perfectly */
+}
+
+@keyframes marqueeDown {
+    0% { transform: translateY(calc(-50% - 10px)); }
+    100% { transform: translateY(0); }
+}
+
+.masonry-item {
+    break-inside: avoid;
+    margin-bottom: 20px;
+    display: block;
+    overflow: hidden;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.masonry-item img {
+    width: 100%;
+    height: auto;
+    display: block;
+    transition: transform 0.3s ease;
+}
+
+.masonry-item:hover img {
+    transform: scale(1.05);
+}
+
+/* Override .hero-content max-width since it's now horizontal */
+.hero-content.horizontal-page-scroll {
+    max-width: none;
+    margin: 0;
+    padding: 0 40px;
+}
+
+@media (max-width: 1024px) {
+    .home-col-intro { min-width: 85vw; }
+    .home-col-cards { min-width: 85vw; }
+    .home-col-gallery { min-width: 85vw; }
+}
+
+@media (max-width: 768px) {
+    .horizontal-page-scroll {
+        flex-direction: column;
+        overflow-x: hidden;
+        overflow-y: auto;
+        min-width: 100%;
+        height: auto;
+        padding: 0;
+    }
+    .home-col-intro, .home-col-cards, .home-col-gallery {
+        min-width: 100%;
+        max-width: 100%;
+    }
+    
+    .hero-content.horizontal-page-scroll {
+        padding: 0;
+    }
+    
+    .hero-section {
+        padding: 80px 5px;
+    }
+    
+    .container {
+        padding: 0 5px;
+    }
+    
+    .intro-text, .content-block {
+        padding: 15px 10px;
+    }
 }
 
 .main-title {
@@ -941,4 +1107,151 @@ html {
     .mobile-scroll-hint {
         display: block;
     }
+}
+
+/* ==========================================================================
+   Community Cards Grid (Homepage)
+   ========================================================================== */
+.community-cards-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    max-width: 960px;
+    gap: 30px;
+    margin-top: 138px;
+    padding-bottom: 30px;
+}
+
+/* Custom scrollbar for cards grid - No longer needed as it wraps, but left for safety */
+.community-cards-grid::-webkit-scrollbar {
+    height: 8px;
+}
+.community-cards-grid::-webkit-scrollbar-track {
+    background: rgba(216, 200, 176, 0.3);
+    border-radius: 4px;
+}
+.community-cards-grid::-webkit-scrollbar-thumb {
+    background: var(--accent-terracotta);
+    border-radius: 4px;
+}
+
+.community-card {
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    text-decoration: none;
+    display: flex;
+    flex-direction: column;
+    border: 1px solid var(--accent-beige);
+    width: 300px;
+    flex-shrink: 0;
+}
+
+.community-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.card-image-container {
+    width: 100%;
+    height: 200px;
+    overflow: hidden;
+}
+
+.card-image-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.community-card:hover .card-image-container img {
+    transform: scale(1.05);
+}
+
+.card-content {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.card-title {
+    font-family: var(--font-heading);
+    font-size: 1.4rem;
+    color: var(--text-main);
+    margin-bottom: 10px;
+    font-weight: 700;
+}
+
+.card-meta {
+    margin-top: auto;
+    font-family: var(--font-body);
+    font-size: 0.9rem;
+    color: var(--accent-terracotta);
+    font-style: italic;
+}
+
+/* ==========================================================================
+   Image Modal / Lightbox
+   ========================================================================== */
+.image-modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background-color: rgba(0, 0, 0, 0.85);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 99999;
+    backdrop-filter: blur(5px);
+    cursor: zoom-out;
+}
+
+.image-modal-content {
+    width: 90vw;
+    height: 90vh;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.image-modal-content img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    cursor: default;
+    filter: drop-shadow(0 4px 20px rgba(0,0,0,0.5));
+}
+
+.image-modal-close {
+    position: fixed;
+    top: 20px;
+    right: 30px;
+    color: white;
+    font-size: 40px;
+    cursor: pointer;
+    background: none;
+    border: none;
+    padding: 10px;
+    line-height: 1;
+    z-index: 100000;
+}
+
+.image-modal-close:hover {
+    color: var(--accent-terracotta);
+}
+
+.clickable-image {
+    cursor: zoom-in;
+    transition: transform 0.3s ease;
+}
+
+.clickable-image:hover {
+    transform: scale(1.02);
 }
