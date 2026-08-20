@@ -119,7 +119,7 @@ export default function TalatNoi() {
                   </div>
                   
                   <AutoScrollGallery>
-                      {Array.from({ length: 39 }, (_, i) => i + 1).map(num => (
+                      {Array.from({ length: 16 }, (_, i) => i + 1).map(num => (
                           <ZoomableImage key={num} src={`/Talat_Noi/LINE_ALBUM_Talat%20Noi_260724_${num}.jpg`} alt={`Talat Noi Gallery ${num}`} />
                       ))}
                   </AutoScrollGallery>
