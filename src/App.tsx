@@ -176,7 +176,7 @@ function App() {
 
                 <footer>
                     <div className="container">
-                        <p>&copy; 2026 Regards sur Bangkok Projet de l’université Silpakorn</p>
+                        <p>&copy; 2026 Regards sur Bangkok, projet de l’université Silpakorn</p>
                     </div>
                 </footer>
             </div>

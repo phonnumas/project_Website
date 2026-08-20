@@ -322,6 +322,7 @@ a:hover {
     #accueil {
         min-width: max-content;
         min-height: 100vh;
+        padding: 40px 20px 90px 20px;
     }
 }
 
@@ -373,7 +374,8 @@ a:hover {
     display: flex;
     gap: 20px;
     width: 100%;
-    height: 90vh; /* Adjust height so it fits well on screen */
+    height: calc(100vh - 160px);
+    max-height: 750px;
     overflow: hidden;
     position: relative;
     pointer-events: none; /* Let pointer events pass if not needed, but wait, ZoomableImage needs clicks */
@@ -855,6 +857,37 @@ footer {
     color: var(--bg-color);
     font-size: 0.9rem;
     margin-top: auto;
+    width: 100%;
+}
+
+@media (min-width: 901px) {
+    .main-content-wrapper.home-layout footer {
+        position: fixed;
+        bottom: 0;
+        left: 280px;
+        right: 0;
+        width: auto;
+        padding: 16px 0;
+        z-index: 100;
+        transition: left 0.3s ease;
+    }
+
+    .main-content-wrapper.expanded.home-layout footer {
+        left: 80px;
+        right: 0;
+    }
+}
+
+@media (min-width: 769px) and (max-width: 900px) {
+    .main-content-wrapper.home-layout footer {
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        width: 100%;
+        padding: 16px 0;
+        z-index: 100;
+    }
 }
 
 /* ==========================================================================
