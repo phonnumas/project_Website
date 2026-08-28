@@ -30,14 +30,14 @@ export default function KudiChin() {
                               <h3 id="particularites">Les particularités de la communauté</h3>
                               <div className="list-item">
                                   <h4>1. Une destination culturelle au bord du fleuve Chao Phraya</h4>
-                                  <p>La communauté possède de nombreuses ruelles anciennes, une atmosphère paisible ainsi qu’une architecture traditionnelle bien préservée. C’est un lieu idéal pour se promener, découvrir le mode de vie des habitants et apprécier l’identité culturelle du quartier</p>
+                                  <p>La communauté possède de nombreuses ruelles anciennes, une atmosphère paisible ainsi qu’une architecture traditionnelle bien préservée. C’est un lieu idéal pour se promener, découvrir le mode de vie des habitants et apprécier l’identité culturelle du quartier.</p>
                               </div>
                               <div className="list-item">
-                                  <h4>2. Une gastronomie locale aux saveurs uniques</h4>
+                                  <h4>2.  Une gastronomie locale aux saveurs uniques</h4>
                                   <p>Kudi Chin est réputée pour ses spécialités culinaires traditionnelles, notamment le célèbre Khanom Farang Kudi Chin. Ces produits sont encore préparés selon des recettes familiales transmises de génération en génération, permettant aux visiteurs de découvrir des saveurs authentiques devenues rares ailleurs.</p>
                               </div>
                               <div className="list-item">
-                                  <h4>3. Un lieu de découverte historique et culturelle</h4>
+                                  <h4>3.  Un lieu de découverte historique et culturelle</h4>
                                   <p>La communauté abrite plusieurs musées, lieux de culte et sites historiques permettant aux visiteurs de mieux comprendre son histoire, ses croyances et son patrimoine culturel à travers une expérience immersive sur place.</p>
                               </div>
                           </div>
@@ -67,7 +67,7 @@ export default function KudiChin() {
                               </div>
                               <div className="list-item">
                                   <h4>4. Les souvenirs et l’artisanat local</h4>
-                                  <p>La communauté propose également divers souvenirs et créations artisanales inspirés de son histoire et de son identité culturelle, tels originaux objets faits main, aimants, cartes postales et d’autres produits locaux. Ces articles constituent des cadeaux appréciés pour garder un souvenir de la visite.</p>
+                                  <p>La communauté propose également divers souvenirs et créations artisanales inspirés de son histoire et de son identité culturelle, tels que des objets originaux faits main, des aimants, des cartes postales et d’autres produits locaux. Ces articles constituent des cadeaux appréciés pour garder un souvenir de la visite.</p>
                               </div>
                           </div>
 
@@ -86,7 +86,7 @@ export default function KudiChin() {
                           <div className="content-block transport-block">
                               <h3 id="transport">Comment s’y rendre</h3>
                               <ul>
-                                  <li><strong>En MRT (métro) :</strong> Ligne bleue: descendre à la station Itsaraphap (BL32), sortie 2. La communauté se trouve à environ 800 à 1 000 mètres de la station. Il est également possible de prendre un moto-taxi pour rejoindre le quartier. Le tarif du MRT varie généralement entre 17 et 43 bahts selon la station de départ.</li>
+                                  <li><strong>En MRT (métro) :</strong> ligne bleue: Descendez à la station Itsaraphap (BL32), sortie 2. La communauté se trouve à environ 800 à 1 000 mètres de la station. Il est également possible de prendre un moto-taxi pour rejoindre le quartier. Le tarif du MRT varie généralement entre 17 et 43 bahts selon la station de départ.</li>
                                   <li><strong>En bus :</strong> Les lignes 40, 56, 57, 81, 146 et 149 desservent les environs du temple de Kalayanamit ou de la rue Itsaraphap. Il suffit ensuite de marcher quelques minutes pour rejoindre la communauté. Le tarif varie généralement entre 8 et 25 bahts selon la distance et le type de bus.</li>
                                   <li><strong>En bateau express du Chao Phraya :</strong> Les visiteurs peuvent descendre à l’embarcadère de Rachini ou à celui de Yodpiman, puis prendre un ferry pour rejoindre la communauté de Kudi Chin. Le tarif du bateau varie généralement entre 16 et 30 bahts selon le point de départ.</li>
                                   <li><strong>En voiture particulière :</strong> Il est possible d’accéder à Kudi Chin par Arun Amarin Road ou Itsaraphap Road. Toutefois, les rues à l’intérieur du quartier sont étroites et les places de stationnement sont limitées. Il est donc conseillé de se garer à proximité et de poursuivre la visite à pied.</li>

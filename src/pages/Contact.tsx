@@ -16,15 +16,15 @@ export default function Contact() {
                           <div className="author-avatar">
                               <img src="/profile/LINE_ALBUM_l’équipe de réalisation_260818_3.jpg" alt="Mlle. Phatcharawan BAENCHAD" style={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: 'center 15%' }} />
                           </div>
-                          <h3>Mlle. Phatcharawan BAENCHAD</h3>
-                          <p>Jeune Ambassadeur Francophone</p>
+                          <h3>Mlle Phatcharawan BAENCHAD</h3>
+                          <p>Jeune Ambassadrice Francophone</p>
                       </div>
                       <div className="author">
                           <div className="author-avatar">
                               <img src="/profile/LINE_ALBUM_l’équipe de réalisation_260818_2.jpg?v=3" alt="Mlle. Rattanaphon DAPTHAISONG" style={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: 'center 15%' }} />
                           </div>
-                          <h3>Mlle. Rattanaphon DAPTHAISONG</h3>
-                          <p>Jeune Ambassadeur Francophone</p>
+                          <h3>Mlle Rattanaphon DAPTHAISONG</h3>
+                          <p>Jeune Ambassadrice Francophone</p>
                       </div>
                   </div>
 
@@ -38,7 +38,7 @@ export default function Contact() {
                       </div>
                   </div>
 
-                  <p className="site-credit">Ce site a été réalisé par deux étudiantes passionnées par le patrimoine et les communautés de Bangkok, en faculté d'archéologie à l’université Silpakorn .</p>
+                  <p className="site-credit">Ce site a été réalisé par deux étudiantes de la faculté d’archéologie de l’université Silpakorn, passionnées par le patrimoine et les communautés de Bangkok.</p>
               </div>
           </section>
         </main>

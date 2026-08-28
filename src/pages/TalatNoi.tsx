@@ -21,8 +21,8 @@ export default function TalatNoi() {
                       <div className="left-column">
                           <div className="content-block">
                               <h3 id="origine">L’origine</h3>
-                              <p>Talat Noi est l’une des plus anciennes communautés de Bangkok. Située dans le quartier historique de Charoen Krung. Cette communauté existe depuis plus de 200 ans, depuis le début de l’époque de Rattanakosin. Autrefois connue sous le nom de Ban Rong Kratha, cette zone accueillait principalement des artisans chinois hokkiens spécialisés dans le travail du métal. Grâce à sa proximité avec Sampheng, principal centre commercial de Bangkok à l’époque, le quartier est rapidement devenu un lieu d’installation privilégié pour les marchands chinois arrivés par voie fluviale.</p>
-                              <p>Au fil du temps, Talat Noi s’est développé comme un espace de rencontre entre différentes communautés. Chinois, Vietnamiens, Portugais et Français y ont vécu côte à côte, laissant chacun leur empreinte dans l’histoire, l’architecture et l’identité culturelle du quartier.</p>
+                              <p>Talat Noi est l’une des plus anciennes communautés de Bangkok. Située dans le quartier historique de Charoen Krung, cette communauté existedepuis plus de 200 ans et remonte au début de l’époque de Rattanakosin. Autrefois connue sous le nom de Ban Rong Kratha, cette zone accueillait principalement des artisans chinois hokkiens spécialisés dans le travail du métal. Grâce à sa proximité avec Sampheng, principal centre commercial de Bangkok à l’époque, le quartier est rapidement devenu un lieu d’installation privilégié pour les marchands chinois arrivés par voie fluviale.</p>
+                              <p>Au fil du temps, Talat Noi s’est développé comme un espace de rencontre entre différentes communautés. Chinois, Vietnamiens, Portugais et Français y ont vécu côte à côte, laissant chacun son empreinte dans l’histoire, l’architecture et l’identité culturelle du quartier.</p>
                           </div>
 
                           <div className="content-block">
@@ -32,8 +32,8 @@ export default function TalatNoi() {
                                   <p>Talat Noi est un quartier historique qui témoigne de la coexistence harmonieuse des cultures thaïlandaise et chinoise. On y trouve de nombreux bâtiments centenaires, notamment des maisons traditionnelles chinoises, d’anciens entrepôts et des édifices de style colonial. Les visiteurs peuvent ainsi découvrir une atmosphère authentique au cœur de la ville moderne.</p>
                               </div>
                               <div className="list-item">
-                                  <h4>2. Le Street Art au cœur des ruelles de Talat Noi</h4>
-                                  <p>Les petites ruelles de Talat Noi abritent de nombreuses œuvres de Street Art réalisées par des artistes thaïlandais et étrangers. Ces fresques racontent l’histoire, la vie quotidienne et l’identité du quartier. Elles transforment les murs en véritables galeries d’art à ciel ouvert et attirent de nombreux amateurs de photographie.</p>
+                                  <h4>2. Le street Art au cœur des ruelles de Talat Noi</h4>
+                                  <p>Les petites ruelles de Talat Noi abritent de nombreuses œuvres de street Art réalisées par des artistes thaïlandais et étrangers. Ces fresques racontent l’histoire, la vie quotidienne et l’identité du quartier. Elles transforment les murs en véritables galeries d’art à ciel ouvert et attirent de nombreux amateurs de photographie.</p>
                               </div>
                               <div className="list-item">
                                   <h4>3. Le quartier de Siang Kong, célèbre pour les pièces automobiles et les objets anciens</h4>
@@ -41,7 +41,7 @@ export default function TalatNoi() {
                               </div>
                               <div className="list-item">
                                   <h4>4. Le musée de Talat Noi</h4>
-                                  <p>Installé dans un ancien atelier de mécanique rénové au bord du fleuve Chao Phraya, le musée de Talat Noi présente l’histoire, l’économie, la culture et le mode de vie de la communauté. Les visiteurs peuvent y découvrir l’évolution du quartier, depuis l’époque des artisan's chinois jusqu’à son développement en tant que centre de Siang Kong. C’est un excellent point de départ pour mieux comprendre l’histoire de Talat Noi.</p>
+                                  <p>Installé dans un ancien atelier de mécanique rénové au bord du fleuve Chao Phraya, le musée de Talat Noi présente l’histoire, l’économie, la culture et le mode de vie de la communauté. Les visiteurs peuvent y découvrir l’évolution du quartier, depuis l’époque des artisans chinois jusqu’à son développement en tant que centre de Siang Kong. C’est un excellent point de départ pour mieux comprendre l’histoire de Talat Noi.</p>
                               </div>
                               <div className="list-item">
                                   <h4>5. Kuay Tiao Roo, une adresse incontournable de Talat Noi</h4>
@@ -91,15 +91,15 @@ export default function TalatNoi() {
                               </AutoScrollGallery>
 
                               <p>Surnommé Talak Kia par les habitants d’origine chinoise, Talat Noi est un quartier historique situé sur les rives du fleuve Chao Phraya. Malgré l’évolution rapide de Bangkok, le quartier a su préserver son mode de vie traditionnel ainsi que le charme de son patrimoine culturel.</p>
-                              <p>Ancien quartier commerçant lié au transport fluvial, Talat Noi est aujourd’hui connu pour ses activités artisanales, notamment les activités artisanales liées au travail du métal et au commerce de pièces détachées anciennes dans le quartier de Siang Kong. Ces activités coexistent harmonieusement avec les galeries d’art, les cafés modernes et les espaces créatifs.</p>
+                              <p>Ancien quartier commerçant lié au transport fluvial, Talat Noi est aujourd’hui connu pour ses activités artisanales, notamment le travail du métal et le commerce de pièces détachées anciennes dans le quartier de Siang Kong. Ces activités coexistent harmonieusement avec les galeries d’art, les cafés modernes et les espaces créatifs.</p>
                               <p>L’un des principaux attraits de Talat Noi est son caractère multiculturel. Les visiteurs peuvent y découvrir d’anciens sanctuaires chinois, d’anciennes demeures chinoises ainsi qu’une église catholique de style gothique. En parcourant les ruelles décorées de Street Art, ils plongent dans une histoire riche où traditions et modernité se rencontrent avec élégance.</p>
                           </div>
 
                           <div className="content-block transport-block">
                               <h3 id="transport">Comment s’y rendre</h3>
                               <ul>
-                                  <li><strong>En MRT (métro) :</strong> Ligne bleue : descendre à la station Hua Lamphong (BL28), sortie 1. Le tarif varie généralement entre 17 et 45 bahts selon la station de départ. Depuis la station, Talat Noi se trouve à environ 650 mètres à pied. Il est également possible de poursuivre le trajet en moto-taxi.</li>
-                                  <li><strong>En BTS (Skytrain) :</strong> Ligne Silom : descendre à la station Saphan Taksin (S6), sortie 1. Le tarif varie entre 17 et 45 bahts selon la station de départ. Ensuite, prendre le bateau à Sathorn Pier (Central Pier) jusqu’à Marine Department Pier (N4). Le trajet en bateau coûte environ 21 bahts. Il reste ensuite environ 100 mètres à parcourir à pied.</li>
+                                  <li><strong>En MRT (métro) :</strong> ligne bleue : Descendez à la station Hua Lamphong (BL28), sortie 1. Le tarif varie généralement entre 17 et 45 bahts selon la station de départ. Depuis la station, Talat Noi se trouve à environ 650 mètres à pied. Il est également possible de poursuivre le trajet en moto-taxi.</li>
+                                  <li><strong>En BTS (Skytrain) :</strong> ligne Silom : Descendez à la station Saphan Taksin (S6), sortie 1. Le tarif varie entre 17 et 45 bahts selon la station de départ. Ensuite, prendre le bateau à Sathorn Pier (Central Pier) jusqu’à Marine Department Pier (N4). Le trajet en bateau coûte environ 21 bahts. Il reste ensuite environ 100 mètres à parcourir à pied.</li>
                                   <li><strong>En bateau express du Chao Phraya :</strong> Pour profiter des paysages du fleuve, il est possible de descendre à Si Phraya Pier (N3). Le tarif ne dépasse généralement pas 24 bahts selon le point d’embarquement. Talat Noi se situe à environ 750 mètres du quai.</li>
                                   <li><strong>En bus :</strong> Les lignes 1, 35, 3-52, 75, 36 (climatisée) et 108 desservent le quartier. Il est conseillé de descendre sur Charoen Krung Road, à l’arrêt Talat Noi ou à proximité de Si Phraya Pier. Le tarif est généralement compris entre 15 et 25 bahts selon la distance parcourue.</li>
                               </ul>

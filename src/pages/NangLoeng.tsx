@@ -21,23 +21,23 @@ export default function NangLoeng() {
                       <div className="left-column">
                           <div className="content-block">
                               <h3 id="origine">L’origine</h3>
-                              <p>La communauté de Nang Loeng est une ancienne communauté située dans le district de Pom Prap Sattru Phai, à Bangkok. Des habitants de différentes origines y vivent, notamment des Chinois, des Vietnamiens, des Môns et des chrétiens. La communauté est également connue pour la préservation de son patrimoine culturel, en particulier le théâtre traditionnel Chatri et les costumes du théâtre comme Khon.</p>
-                              <p>Le marché de Nang Loeng est le premier marché terrestre de Thaïlande qui ouvert en 1900, on peut découvrir une grande variété de desserts et de plats thaïlandais. Le nom « Nang Loeng » vient du mot môn « I Loeng », qui signifie « jarre » ou « pot en terre ». Selon une hypothèse, autrefois, des Môns du district de Sam Khok, dans la province de Pathum Thani, remontaient le canal Phadung Krung Kasem en bateau pour vendre des poteries. Avec le temps, ce nom est devenu le nom de la communauté. Plus tard, sous le règne du roi Rama V, le nom a été changé en « Nang Loeng », une appellation jugée plus polie à cette époque.</p>
+                              <p>La communauté de Nang Loeng est une ancienne communauté située dans le district de Pom Prap Sattru Phai, à Bangkok. Des habitants de différentes origines y vivent, notamment des habitants d’origines chinoise, vietnamienne et mône, ainsi que des communautés chrétiennes. La communauté est également connue pour la préservation de son patrimoine culturel, en particulier le théâtre traditionnel Lakhon Chatri ainsi que l’artisanat lié au Khon, notamment la confection de masques et de costumes.</p>
+                              <p>Le marché de Nang Loeng est le premier marché terrestre de Thaïlande. Ouvert en 1900, il propose une grande variété de desserts et de plats thaïlandais. Le nom « Nang Loeng » vient du mot môn « I Loeng », qui signifie « jarre » ou « pot en terre ». Selon une hypothèse, autrefois, des Môns du district de Sam Khok, dans la province de Pathum Thani, remontaient le canal Phadung Krung Kasem en bateau pour vendre des poteries. Avec le temps, ce nom est devenu le nom de la communauté. Plus tard, sous le règne du roi Rama V, le nom a été changé en « Nang Loeng », une appellation jugée plus polie à cette époque.</p>
                           </div>
 
                           <div className="content-block">
                               <h3 id="particularites">Les particularités de la communauté</h3>
                               <div className="list-item">
                                   <h4>1. C'est un centre d'art, de culture et de divertissement.</h4>
-                                  <p>La communauté de Nang Loeng est considérée comme le centre de l'art, de la culture et du divertissement. On trouve le drame Chatri et l'artisanat Khon, y compris le pavillon Chalerm Thani, qui est le premier cinéma en bois de Thaïlande.</p>
+                                  <p>La communauté de Nang Loeng est considérée comme le centre de l'art, de la culture et du divertissement. On y trouve le théâtre Lakhon Chatri et l’artisanat lié au Khon. On peut également y découvrir le pavillon Chalerm Thani, l’un des premiers cinémas en bois de Thaïlande.</p>
                               </div>
                               <div className="list-item">
                                   <h4>2. L’architecture occidentale et chinoise</h4>
-                                  <p>Dans la communauté de Nang Loeng, vous pourrez découvrir un ancien bâtiment de style colonial. Il est une combinaison de l’architecture occidentale et chinoise. Ces bâtiments ont été construits entre les règnes du roi Rama V et du roi Rama VI. Son architecture reflète le mode de vie des habitants de l’époque.</p>
+                                  <p>Dans la communauté de Nang Loeng, vous pourrez découvrir d’anciens bâtiments de style colonial. Ils combinent des influences architecturales occidentales et chinoises. Ces bâtiments ont été construits entre les règnes des rois Rama V et Rama VI. Leur architecture reflète le mode de vie des habitants de l’époque.</p>
                               </div>
                               <div className="list-item">
                                   <h4>3. Un véritable paradis de la gastronomie</h4>
-                                  <p>La communauté de Nang Loeng est un quartier réputé pour sa cuisine. Elle abrite également le premier marché terrestre de Thaïlande qui est vieux de plus de cent ans. Vous y trouverez une grande variété de plats salés et sucrés, des desserts thaïlandais traditionnels préparés selon les recettes de la cour royale, ainsi que des spécialités rares que l’on trouve difficilement ailleurs.</p>
+                                  <p>La communauté de Nang Loeng est un quartier réputé pour sa cuisine. Elle abrite également le premier marché terrestre de Thaïlande, qui existe depuis plus de cent ans. Vous y trouverez une grande variété de plats salés et sucrés, des desserts thaïlandais traditionnels préparés selon les recettes de la cour royale, ainsi que des spécialités rares que l’on trouve difficilement ailleurs.</p>
                               </div>
                           </div>
                       </div>
@@ -62,11 +62,11 @@ export default function NangLoeng() {
                               </div>
                               <div className="list-item">
                                   <h4>3. La boutique de desserts thaïlandais Nantha</h4>
-                                  <p>Cette boutique propose des desserts thaïlandais traditionnels que l’on trouve rarement aujourd’hui. Vous pourrez déguster des desserts à base de taro, de banane ou de patate douce, ainsi que du riz gluant avec de la crème aux œufs.</p>
+                                  <p>Cette boutique propose des desserts thaïlandais traditionnels que l’on trouve rarement aujourd’hui. Vous pourrez déguster des desserts à base de taro, de banane ou de patate douce, ainsi que du riz gluant avec de la crème aux œufs</p>
                               </div>
                               <div className="list-item">
                                   <h4>4. Les saucisses au pla naem</h4>
-                                  <p>Les saucisses au pla naem est une saucisse thaïlandaise servie avec des légumes frais, des herbes et une sauce traditionnelle. C’est une spécialité célèbre du marché de Nang Loeng. On y vend aussi des saucisses de porc et des saucisses de riz. Elles sont savoureuses, joliment présentées et préparées avec soin.</p>
+                                  <p>Les saucisses au « pla naem » sont des saucisses thaïlandaises servies avec des légumes frais, des herbes et une sauce traditionnelle. C’est une spécialité célèbre du marché de Nang Loeng. On y vend aussi des saucisses de porc et des saucisses de riz.  Elles sont savoureuses, joliment présentées et préparées avec soin.</p>
                               </div>
                               <div className="list-item">
                                   <h4>5. Le restaurant Boonlert</h4>
@@ -84,8 +84,8 @@ export default function NangLoeng() {
                                   <ZoomableImage src="/NangLoeng_8.jpg" alt="Nang Loeng Lifestyle 4" className="grid-image" />
                               </AutoScrollGallery>
 
-                              <p>La communauté de Nang Loeng est une communauté multiculturelle où vivent ensemble des Thaïlandais d’origine chinoise, vietnamienne et môn depuis de nombreuses années.</p>
-                              <p>Autrefois, Nang Loeng était un quartier très animé, comparable à Siam Square aujourd’hui. Il était célèbre pour une forme de théâtre traditionnel thaïlandais appelée Lakhon Chatri, un art qui mérite d’être préservé. On y trouve également le pavillon Chalerm Thani, l’un des premiers cinémas de Thaïlande, installé dans un ancien bâtiment en bois.</p>
+                              <p>La communauté de Nang Loeng est une communauté multiculturelle où vivent ensemble des Thaïlandais d’origines chinoise, vietnamienne et mône depuis de nombreuses années.</p>
+                              <p>Autrefois, Nang Loeng était un quartier très animé, comparable à ce qu’est Siam Square aujourd’hui. Il était célèbre pour une forme de théâtre traditionnel thaïlandais appelée Lakhon Chatri, un art qui mérite d’être préservé. On y trouve également le pavillon Chalerm Thani, l’un des premiers cinémas de Thaïlande, installé dans un ancien bâtiment en bois.</p>
                               <p>Ce quartier possède une pharmacie traditionnelle datant du règne du roi Rama VI. Vous pourrez également découvrir de nombreuses spécialités culinaires, comme les nouilles hokkiennes, les crêpes vietnamiennes et des desserts thaïlandais traditionnels préparés selon les recettes de la cour royale.</p>
                               <p>Enfin, la communauté conserve plusieurs bâtiments de style colonial qui témoignent du mélange harmonieux des différentes cultures présentes à Nang Loeng.</p>
                           </div>
@@ -93,10 +93,10 @@ export default function NangLoeng() {
                           <div className="content-block transport-block">
                               <h3 id="transport">Comment s’y rendre</h3>
                               <ul>
-                                  <li><strong>En MRT (métro) :</strong> Ligne bleue : Descendez à la station Sam Yot (BL30), sortie 1. Le trajet coûte environ 17 à 45 bahts, selon votre station de départ. Ensuite, marchez environ 15 minutes ou prenez un bus, un taxi ou un tuk-tuk.</li>
-                                  <li><strong>En BTS (skytrain) :</strong> Ligne Sukhumvit : descendez à la station Ratchathewi (N1). Le trajet coûte environ 16 à 45 bahts, selon votre station de départ. Ensuite, prenez un taxi ou un tuk-tuk environ 10 minutes.</li>
-                                  <li><strong>En bus :</strong> Prenez le bus des lignes S1, 2, A4, 5, 8, 10, 44, 53, 60, 79, 509, 511 (AC), 1-7E, 1-9E, 70E, 3-2E et 4-68. Le tarif est d’environ 15 à 25 bahts, selon la distance. Descendez près du carrefour de Nang Loeng, de la route Ratchadamnoen Nok ou de la route Nakhon Sawan, puis marchez moins de 500 mètres.</li>
-                                  <li><strong>En voiture :</strong> Vous pouvez garer le long du chemin Nakhon Sawan ou du chemin Krung Kasem pendant les horaires autorisés. Il est également possible de se garer au temple Somanat Ratchaworawihan, situé à environ 300 à 500 mètres du marché.</li>
+                                  <li><strong>En MRT (métro) :</strong> ligne bleue : Descendez à la station Sam Yot (BL30), sortie 1. Le trajet coûte environ 17 à 45 bahts, selon votre station de départ. Ensuite, marchez environ 15 minutes ou prenez un bus, un taxi ou un tuk-tuk.</li>
+                                  <li><strong>En BTS (skytrain) :</strong> ligne Sukhumvit : Descendez à la station Ratchathewi (N1). Le trajet coûte environ 16 à 45 bahts, selon votre station de départ. Ensuite, prenez un taxi ou un tuk-tuk pour un trajet d’environ 10 minutes</li>
+                                  <li><strong>En bus :</strong> Prenez l’une des lignes de bus suivantes : S1, 2, A4, 5, 8, 10, 44, 53, 60, 79, 509, 511 (AC), 1-7E, 1-9E, 70E, 3-2E et 4-68.Le tarif est d’environ 15 à 25 bahts, selon la distance. Descendez près du carrefour de Nang Loeng, de la rue Ratchadamnoen Nok ou de la rue Nakhon Sawan, puis marchez moins de 500 mètres</li>
+                                  <li><strong>En voiture :</strong> Vous pouvez  garer le long du chemin Nakhon Sawan ou du chemin Krung Kasem pendant les horaires autorisés. Il est également possible de se garer au temple Somanat Ratchaworawihan, situé à environ 300 à 500 mètres du marché.</li>
                               </ul>
                               <div style={{ marginTop: '20px' }}>
                                   <iframe
