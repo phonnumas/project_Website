@@ -9,7 +9,7 @@ export default function KudiChin() {
             <section id="kudi-chin" className="community-section">
               <div className="container">
                   <div className="community-header">
-                      <h2>Kudi Chin</h2>
+                      <h1>Kudi Chin</h1>
                       <div className="header-decoration"></div>
                   </div>
 

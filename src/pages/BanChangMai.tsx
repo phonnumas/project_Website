@@ -9,7 +9,7 @@ export default function BanChangMai() {
             <section id="ban-chang-mai" className="community-section">
                 <div className="container">
                     <div className="community-header">
-                        <h2>Ban Chang Mai</h2>
+                        <h1>Ban Chang Mai</h1>
                         <div className="header-decoration"></div>
                     </div>
 

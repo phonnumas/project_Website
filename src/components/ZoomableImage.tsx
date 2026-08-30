@@ -10,6 +10,8 @@ export default function ZoomableImage(props: ZoomableImageProps) {
     return (
         <>
             <img 
+                loading="lazy"
+                decoding="async"
                 {...props} 
                 className={`${props.className || ''} clickable-image`} 
                 onClick={(e) => {

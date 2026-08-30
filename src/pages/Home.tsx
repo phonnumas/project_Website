@@ -45,6 +45,8 @@ export default function Home() {
                                 src="/Behind/LINE_ALBUM_รูปหน้าแรกเพิ่ม_260820_1.jpg" 
                                 alt="Bangkok" 
                                 className="home-banner-img" 
+                                loading="eager"
+                                fetchPriority="high"
                             />
                         </div>
                         <h2 className="subtitle">Bienvenue pour un nouveau voyage à Bangkok</h2>
@@ -66,7 +68,7 @@ export default function Home() {
                             {communities.map((comm, idx) => (
                                 <Link to={comm.path} key={idx} className="community-card">
                                     <div className="card-image-container">
-                                        <img src={comm.image} alt={comm.name} />
+                                        <img src={comm.image} alt={comm.name} loading="lazy" decoding="async" />
                                     </div>
                                     <div className="card-content">
                                         <h3 className="card-title">{comm.name}</h3>

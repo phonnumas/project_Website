@@ -9,7 +9,7 @@ export default function KhlongLatMayom() {
             <section id="khlong-lat-mayom" className="community-section">
               <div className="container">
                   <div className="community-header">
-                      <h2>Khlong Lat Mayom</h2>
+                      <h1>Khlong Lat Mayom</h1>
                       <div className="header-decoration"></div>
                   </div>
 

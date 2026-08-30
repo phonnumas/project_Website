@@ -9,7 +9,7 @@ export default function TalatNoi() {
             <section id="talat-noi" className="community-section">
               <div className="container">
                   <div className="community-header">
-                      <h2>Talat Noi</h2>
+                      <h1>Talat Noi</h1>
                       <div className="header-decoration"></div>
                   </div>
 

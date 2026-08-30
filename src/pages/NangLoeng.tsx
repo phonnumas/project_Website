@@ -9,7 +9,7 @@ export default function NangLoeng() {
             <section id="nang-loeng" className="community-section">
               <div className="container">
                   <div className="community-header">
-                      <h2>Nang Loeng</h2>
+                      <h1>Nang Loeng</h1>
                       <div className="header-decoration"></div>
                   </div>
 

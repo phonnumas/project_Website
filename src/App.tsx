@@ -9,6 +9,8 @@ import KhlongLatMayom from './pages/KhlongLatMayom';
 import TalatNoi from './pages/TalatNoi';
 import KudiChin from './pages/KudiChin';
 import Contact from './pages/Contact';
+import NotFound from './pages/NotFound';
+import RouteSeo from './components/RouteSeo';
 
 function ScrollToTop() {
     const { pathname, hash } = useLocation();
@@ -88,6 +90,7 @@ function App() {
 
     return (
         <>
+            <RouteSeo />
             <ScrollToTop />
             <ScrollToTopButton />
             <nav className={`navbar ${isSidebarCollapsed ? 'collapsed' : ''} ${pathname === '/' ? 'home-navbar' : ''}`}>
@@ -96,7 +99,7 @@ function App() {
                         <div className="sidebar-toggle" onClick={() => setIsSidebarCollapsed(!isSidebarCollapsed)} title="Toggle Sidebar">
                             <i className="fa-solid fa-bars"></i>
                         </div>
-                        <a href="/" className="logo">Regards sur Bangkok</a>
+                        <Link to="/" className="logo">Regards sur Bangkok</Link>
                     </div>
 
                     <div className="hamburger" onClick={toggleMenu}>
@@ -172,6 +175,7 @@ function App() {
                     <Route path="/talat-noi" element={<TalatNoi />} />
                     <Route path="/kudi-chin" element={<KudiChin />} />
                     <Route path="/contact" element={<Contact />} />
+                    <Route path="*" element={<NotFound />} />
                 </Routes>
 
                 <footer>
