@@ -16,7 +16,7 @@ export default function KhlongLatMayom() {
                   
                     <div className="community-page-layout">
 
-                        <div className="community-main-content" style={{ paddingTop: '45vh' }}>
+                        <div className="community-main-content">
                             <div className="community-split">
                       <div className="left-column">
                           <div className="content-block">
@@ -86,7 +86,7 @@ export default function KhlongLatMayom() {
                           <div className="content-block transport-block">
                               <h3 id="transport">Comment s’y rendre</h3>
                               <ul>
-                                  <li><strong>En MRT (métro) </strong>, ligne bleue de métro : Descendez à la station Bang Khun Non(BL04), sortie 1, puis prenez un taxi, un moto-taxi ou un bus public jusqu'au marché flottant de Khlong Lat Mayom. Cela prend environ 10 à 15 minutes. Le tarif du métro est d'environ 17 à 43 bahts (selon la station de départ)</li>
+                                  <li><strong>En MRT (métro), </strong> ligne bleue de métro : Descendez à la station Bang Khun Non(BL04), sortie 1, puis prenez un taxi, un moto-taxi ou un bus public jusqu'au marché flottant de Khlong Lat Mayom. Cela prend environ 10 à 15 minutes. Le tarif du métro est d'environ 17 à 43 bahts (selon la station de départ)</li>
                                   <li><strong>En transport public :</strong><br/>
                                   1. Prenez le bus n° 101, qui  passe par la rue Kanchanaphisek. Descendez à l'arrêt en face de l’Association de Pak Tai. Prenez ensuite un minibus rouge aux deux rangées jusqu'au marché. Le tarif est d'environ 8 à 15 bahts (selon le type de véhicule et la distance).<br/>
                                   2. Prenez le minibus rouge à deux rangées qui circule entre l'Association de Pak Tai et le marché flottant de Khlong Lat Mayom. Le tarif est d'environ 10 bahts par personne.<br/>

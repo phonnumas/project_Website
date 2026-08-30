@@ -293,6 +293,9 @@ a:hover {
 @media (min-width: 769px) {
     .main-content-wrapper.home-layout {
         min-width: max-content;
+        height: 100vh;
+        max-height: 100vh;
+        overflow-y: hidden;
     }
 }
 
@@ -1114,8 +1117,11 @@ html {
         border-right: none;
         box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
         overflow: visible;
-        position: sticky;
+        position: fixed;
         top: 0;
+        left: 0;
+        right: 0;
+        bottom: auto;
         z-index: 1000;
         border-bottom: 1px solid var(--accent-beige);
         background-color: #fdfcf8;
@@ -1127,6 +1133,15 @@ html {
 
     .main-content-wrapper {
         margin-left: 0;
+        padding-top: 60px;
+    }
+
+    .community-main-content {
+        padding-top: 20px !important;
+    }
+
+    .community-section {
+        padding: 30px 0;
     }
 
     .nav-container {
@@ -1135,6 +1150,19 @@ html {
         align-items: center;
         padding: 15px 20px;
         gap: 0;
+    }
+
+    .nav-header-row {
+        width: auto;
+    }
+
+    .navbar.home-navbar .nav-container {
+        flex-direction: row-reverse;
+    }
+
+    .navbar.home-navbar .nav-header-row {
+        justify-content: flex-end;
+        width: auto;
     }
 
     .hamburger {

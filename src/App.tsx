@@ -90,7 +90,7 @@ function App() {
         <>
             <ScrollToTop />
             <ScrollToTopButton />
-            <nav className={`navbar ${isSidebarCollapsed ? 'collapsed' : ''}`}>
+            <nav className={`navbar ${isSidebarCollapsed ? 'collapsed' : ''} ${pathname === '/' ? 'home-navbar' : ''}`}>
                 <div className="nav-container">
                     <div className="nav-header-row">
                         <div className="sidebar-toggle" onClick={() => setIsSidebarCollapsed(!isSidebarCollapsed)} title="Toggle Sidebar">

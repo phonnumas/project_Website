@@ -16,7 +16,7 @@ export default function NangLoeng() {
                   
                     <div className="community-page-layout">
 
-                        <div className="community-main-content" style={{ paddingTop: '45vh' }}>
+                        <div className="community-main-content">
                             <div className="community-split">
                       <div className="left-column">
                           <div className="content-block">
@@ -93,8 +93,8 @@ export default function NangLoeng() {
                           <div className="content-block transport-block">
                               <h3 id="transport">Comment s’y rendre</h3>
                               <ul>
-                                  <li><strong>En MRT (métro) </strong>, ligne bleue : Descendez à la station Sam Yot (BL30), sortie 1. Le trajet coûte environ 17 à 45 bahts, selon votre station de départ. Ensuite, marchez environ 15 minutes ou prenez un bus, un taxi ou un tuk-tuk.</li>
-                                  <li><strong>En BTS (skytrain) </strong>, ligne Sukhumvit : Descendez à la station Ratchathewi (N1). Le trajet coûte environ 16 à 45 bahts, selon votre station de départ. Ensuite, prenez un taxi ou un tuk-tuk pour un trajet d’environ 10 minutes</li>
+                                  <li><strong>En MRT (métro), </strong> ligne bleue : Descendez à la station Sam Yot (BL30), sortie 1. Le trajet coûte environ 17 à 45 bahts, selon votre station de départ. Ensuite, marchez environ 15 minutes ou prenez un bus, un taxi ou un tuk-tuk.</li>
+                                  <li><strong>En BTS (skytrain), </strong> ligne Sukhumvit : Descendez à la station Ratchathewi (N1). Le trajet coûte environ 16 à 45 bahts, selon votre station de départ. Ensuite, prenez un taxi ou un tuk-tuk pour un trajet d’environ 10 minutes</li>
                                   <li><strong>En bus :</strong> Prenez l’une des lignes de bus suivantes : S1, 2, A4, 5, 8, 10, 44, 53, 60, 79, 509, 511 (AC), 1-7E, 1-9E, 70E, 3-2E et 4-68.Le tarif est d’environ 15 à 25 bahts, selon la distance. Descendez près du carrefour de Nang Loeng, de la rue Ratchadamnoen Nok ou de la rue Nakhon Sawan, puis marchez moins de 500 mètres</li>
                                   <li><strong>En voiture :</strong> Vous pouvez  garer le long du chemin Nakhon Sawan ou du chemin Krung Kasem pendant les horaires autorisés. Il est également possible de se garer au temple Somanat Ratchaworawihan, situé à environ 300 à 500 mètres du marché.</li>
                               </ul>
