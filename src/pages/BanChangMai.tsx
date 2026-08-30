@@ -83,7 +83,7 @@ export default function BanChangMai() {
                                         <h3 id="transport">Comment s’y rendre</h3>
                                         <ul>
                                             <li>
-                                                <strong>En MRT (métro) :</strong> ligne bleue : Descendez à la station Bang Pho (BL09), sortie 2B. Marchez jusqu’à la rue Pracharat Sai 1, puis tournez dans la rue Pracha Naruemit. La communauté se trouve à environ 200 mètres. Le trajet coûte environ 17 à 43 bahts, selon votre station de départ.
+                                                <strong>En MRT (métro) </strong>, ligne bleue : Descendez à la station Bang Pho (BL09), sortie 2B. Marchez jusqu’à la rue Pracharat Sai 1, puis tournez dans la rue Pracha Naruemit. La communauté se trouve à environ 200 mètres. Le trajet coûte environ 17 à 43 bahts, selon votre station de départ.
                                                 <p>Ligne bleue / Ligne violette : descendez à la station Tao Poon (BL10), sortie 4. Marchez environ 200 mètres, puis entrez dans la rue Krungthep–Nonthaburi, puis entrez dans la rue Krungthep–Nonthaburi. Le trajet coûte environ 17 à 43 bahts, mais il peut être plus cher si vous changez de ligne.</p>
                                             </li>
                                             <li><strong>En bus :</strong> Prenez les lignes 16, 30, 32, 49, 50, 65, 66 ou 97. Descendez sur la rue Pracharat Sai 1 ou près de la rue Pracha Naruemit. Le tarif est d’environ 8 à 25 bahts, selon le type de bus et la distance.</li>

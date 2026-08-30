@@ -36,7 +36,7 @@ export default function KhlongLatMayom() {
                                   <p>Ce marché est divisé en plusieurs zones comme des aliments sucrés et salés, des fruits frais, des produits agricoles et des produits communautaires. Les visiteurs bénéficient ainsi d’un large choix de produits.</p>
                               </div>
                               <div className="list-item">
-                                  <h4>3. Il y a beaucoup d’activités à faire</h4>
+                                  <h4>3. De nombreuses activités à découvrir</h4>
                                   <p>À l’intérieur du marché, il est possible de faire une promenade en bateau pour observer la nature et découvrir le mode de vie des habitants le long du canal LatMayom. La promenade dure environ 40 à 50 minutes et coûte 20 bahts par personne. Un bateau peut accueillir environ huit personnes. Les visiteurs venant en groupe peuvent également affréter un bateau. Par conséquent, c’est une activité qui permet aux touristes de découvrir de près l’atmosphère et le charme de la communauté le long du canal. Il y a aussides activités artisanales, comme la peinture de pots de fleurs. On peut dire que le marché flottant de Khlong Lat Mayomconvient aux visiteurs de tous âges.</p>
                               </div>
                           </div>
@@ -66,8 +66,8 @@ export default function KhlongLatMayom() {
                                   <p>Vous y trouverez des nouilles avec la sauce du sud de la Thaïlande (Khanom Jeen Nam Ya), des fruits de mer cuits à la vapeur en papillote (Hor Mok Talay) et des omelettes aux moules (Hoi Tod).</p>
                               </div>
                               <div className="list-item">
-                                  <h4>Des œuvres d’arts et des souvenirs de la communauté</h4>
-                                  <p>On trouve des boutiques de souvenirs qui vendent des cartes postales, des herbes thaïlandaises et des produits artisanaux locaux. Il y a aussi des ateliers de peinture des figurines en stuc, y compris des jouets pour enfants.</p>
+                                  <h4>4. Des œuvres d’arts et des souvenirs de la communauté</h4>
+                                  <p>On trouve des boutiques de souvenirs qui vendent des cartes postales, des herbes thaïlandaises et des produits artisanaux locaux. Il y a aussi des ateliers de peinture sur des figurines en stuc, y compris des jouets pour enfants.</p>
                               </div>
                           </div>
 
@@ -86,9 +86,9 @@ export default function KhlongLatMayom() {
                           <div className="content-block transport-block">
                               <h3 id="transport">Comment s’y rendre</h3>
                               <ul>
-                                  <li><strong>En MRT (métro) :</strong> ligne bleue de métro : Descendez à la station Bang Khun Non(BL04), sortie 1, puis prenez un taxi, un moto-taxi ou un bus public jusqu'au marché flottant de Khlong Lat Mayom. Cela prend environ 10 à 15 minutes. Le tarif du métro est d'environ 17 à 43 bahts (selon la station de départ)</li>
+                                  <li><strong>En MRT (métro) </strong>, ligne bleue de métro : Descendez à la station Bang Khun Non(BL04), sortie 1, puis prenez un taxi, un moto-taxi ou un bus public jusqu'au marché flottant de Khlong Lat Mayom. Cela prend environ 10 à 15 minutes. Le tarif du métro est d'environ 17 à 43 bahts (selon la station de départ)</li>
                                   <li><strong>En transport public :</strong><br/>
-                                  1. Prenez le bus n° 101 qui  passe par la rue Kanchanaphisek. Descendez à l'arrêt en face de l’Association de Pak Tai. Prenez ensuite un minibus rouge aux deux rangées jusqu'au marché. Le tarif est d'environ 8 à 15 bahts (selon le type de véhicule et la distance).<br/>
+                                  1. Prenez le bus n° 101, qui  passe par la rue Kanchanaphisek. Descendez à l'arrêt en face de l’Association de Pak Tai. Prenez ensuite un minibus rouge aux deux rangées jusqu'au marché. Le tarif est d'environ 8 à 15 bahts (selon le type de véhicule et la distance).<br/>
                                   2. Prenez le minibus rouge à deux rangées qui circule entre l'Association de Pak Tai et le marché flottant de Khlong Lat Mayom. Le tarif est d'environ 10 bahts par personne.<br/>
                                   3. Montez dans le minibus rouge aux deux rangées de Wang Lang Pier (Siriraj) avec le panneau "École Photisan – l’Association de Pak Tai", puis effectuez une correspondance pour rejoindre le marché. Le tarif est d'environ 8 à 10 bahts par personne.</li>
                                   <li><strong>En voiture :</strong><br/>

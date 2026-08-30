@@ -54,7 +54,7 @@ export default function Home() {
                     <div className="home-col-cards">
                         <div className="intro-text-col">
                             <div className="intro-text">
-                                <p>Bienvenue pour un nouveau voyage à travers Bangkok
+                                <p>Bienvenue pour un nouveau voyage à travers Bangkok.
                                     Lorsque l’on pense à Bangkok, on imagine souvent les temples, le Grand Palais, la cuisine de rue ou les quartiers commerçants animés. Pourtant, derrière la modernité de la capitale thaïlandaise se cachent de nombreuses communautés anciennes, riches en histoire, en culture et en traditions. Ces communautés ne sont pas seulement des destinations touristiques : elles reflètent aussi le mode de vie, l’identité et le savoir-faire transmis de génération en génération.</p>
                                 <p>Ce site vous invite à découvrir cinq communautés emblématiques de Bangkok : Nang Loeng, Ban Chang Mai, Khlong Lat Mayom, Talat Noi et Kudi Chin. Chacune possède un charme unique. Certaines sont célèbres pour leur cuisine et leurs desserts traditionnels, d’autres racontent une longue histoire liée à des habitants de différentes origines. D’autres encore ont su préserver leurs métiers artisanaux et leur mode de vie traditionnel.</p>
                                 <p>Vous y trouverez des informations sur leur histoire, leurs lieux d’intérêt, leurs produits locaux, leur mode de vie ainsi que des conseils pratiques pour préparer votre visite. Nous espérons que ce site vous permettra de porter un autre regard sur Bangkok, à travers les histoires et la vie quotidienne de ces communautés qui continuent de préserver leur patrimoine culturel.</p>
