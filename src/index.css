@@ -720,6 +720,15 @@ a:hover {
     margin-bottom: 8px;
 }
 
+/* Keep body copy even on both edges across every content page. */
+.intro-text p,
+.content-block p,
+.content-block li {
+    text-align: justify;
+    text-align-last: left;
+    text-justify: inter-word;
+}
+
 .list-item {
     margin-bottom: 20px;
     padding-left: 15px;
